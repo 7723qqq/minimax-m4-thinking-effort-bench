@@ -1,0 +1,4 @@
+bench/vendor/
+video/work/
+__pycache__/
+*.pyc

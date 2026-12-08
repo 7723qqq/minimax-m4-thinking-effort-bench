@@ -1,0 +1,7 @@
+{
+  "sql_schema": {
+    "A": "xhigh",
+    "B": "high",
+    "C": "max"
+  }
+}

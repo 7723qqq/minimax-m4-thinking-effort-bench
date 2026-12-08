@@ -1,0 +1,168 @@
+{
+  "design": "dashboard",
+  "artifact": "index.html",
+  "hard_passed": 17,
+  "hard_total": 17,
+  "hard_failed": [],
+  "artifact_bytes": 27035,
+  "artifact_lines": 803,
+  "screenshots": [
+    "dates_after.png",
+    "dates_before.png",
+    "hover_after.png",
+    "hover_before.png",
+    "hover_tooltip.png",
+    "shot_01500ms.png",
+    "shot_04000ms.png",
+    "narrow_shot_01500ms.png",
+    "narrow_shot_03500ms.png"
+  ],
+  "rubric_criteria": [
+    "信息层级与可读性（标题、图例、坐标轴、单位）",
+    "图表正确性（4 类图表是否与数据一致）",
+    "交互可用性（日期筛选联动、hover 提示）",
+    "视觉统一与配色",
+    "响应式表现"
+  ],
+  "static": {
+    "no_external_url": true,
+    "has_svg_or_canvas": true,
+    "has_date_inputs": true,
+    "has_hover": true,
+    "has_responsive": true,
+    "data_embedded": true,
+    "chart_types_hint": 8
+  },
+  "metrics": {
+    "probe_exit": 0,
+    "canvas_count": 0,
+    "svg_count": 5,
+    "svgs": [
+      {
+        "w": 42,
+        "h": 42,
+        "x": 20,
+        "y": 28,
+        "viewBox": "0 0 42 42",
+        "symbols": 0,
+        "uses": 0,
+        "texts": 0
+      },
+      {
+        "w": 268,
+        "h": 260,
+        "x": 35,
+        "y": 378,
+        "viewBox": "0 0 268 260",
+        "symbols": 0,
+        "uses": 0,
+        "texts": 10
+      },
+      {
+        "w": 268,
+        "h": 260,
+        "x": 349,
+        "y": 378,
+        "viewBox": "0 0 268 260",
+        "symbols": 0,
+        "uses": 0,
+        "texts": 20
+      },
+      {
+        "w": 268,
+        "h": 260,
+        "x": 663,
+        "y": 378,
+        "viewBox": "0 0 268 260",
+        "symbols": 0,
+        "uses": 0,
+        "texts": 2
+      },
+      {
+        "w": 268,
+        "h": 260,
+        "x": 977,
+        "y": 378,
+        "viewBox": "0 0 268 260",
+        "symbols": 0,
+        "uses": 0,
+        "texts": 13
+      }
+    ],
+    "date_inputs": [
+      "2026-10-01",
+      "2026-10-30"
+    ],
+    "ui_node_count": 20,
+    "chart_types_hint": 8,
+    "artifact_bytes": 27035,
+    "artifact_lines": 803,
+    "setdates_result": {
+      "ok": true,
+      "count": 2
+    },
+    "setdates_diff": {
+      "changed_pct": 2.956,
+      "bbox": [
+        35,
+        129,
+        1240,
+        682
+      ],
+      "mean_abs_diff": 2.036
+    },
+    "hover_tooltip_detected": true,
+    "hover_tooltip_text": "2026-10-05（周一）参拜128 人天气阴 · 19.4°C祈愿90 件",
+    "hover_points": 40,
+    "hover_diff": {
+      "changed_pct": 0.0,
+      "bbox": null,
+      "mean_abs_diff": 0.0
+    },
+    "frame_stats": {
+      "size": [
+        1280,
+        720
+      ],
+      "distinct_colors": 6278,
+      "stddev": [
+        42.94,
+        35.05,
+        33.0
+      ],
+      "mean": [
+        33.7,
+        36.0,
+        45.7
+      ]
+    },
+    "narrow_frame_stats": {
+      "size": [
+        640,
+        900
+      ],
+      "distinct_colors": 5258,
+      "stddev": [
+        38.61,
+        32.57,
+        30.01
+      ],
+      "mean": [
+        32.3,
+        34.8,
+        44.8
+      ]
+    },
+    "layout_main": {
+      "n_charts": 4,
+      "distinct_rows": 1,
+      "distinct_cols": 4
+    },
+    "layout_narrow": {
+      "n_charts": 4,
+      "distinct_rows": 2,
+      "distinct_cols": 2
+    }
+  },
+  "details": null
+}

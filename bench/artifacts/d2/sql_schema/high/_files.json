@@ -1,0 +1,14 @@
+{
+  "design_id": "sql_schema",
+  "tier": "high",
+  "artifact": "shrine_db.sql",
+  "artifact_bytes": 8554,
+  "files_created": [
+    [
+      "shrine_db.sql",
+      8554
+    ]
+  ],
+  "out_tokens": 9750,
+  "wall_s": 106.32
+}

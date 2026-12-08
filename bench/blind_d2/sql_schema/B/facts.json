@@ -1,0 +1,148 @@
+{
+  "design": "sql_schema",
+  "artifact": "shrine_db.sql",
+  "hard_passed": 21,
+  "hard_total": 21,
+  "hard_failed": [],
+  "artifact_bytes": 8554,
+  "artifact_lines": 189,
+  "screenshots": [],
+  "rubric_criteria": [
+    "规范化与表结构合理性",
+    "约束完整性（CHECK / 外键 / 一对一）",
+    "索引合理性",
+    "种子数据真实性",
+    "三个查询的正确性与可读性"
+  ],
+  "static": {
+    "has_pragma_fk": true,
+    "has_create_table": 5,
+    "has_check": 14,
+    "has_foreign_key": 4,
+    "has_index": 5,
+    "has_q_markers": true,
+    "no_external_url": true
+  },
+  "metrics": {
+    "artifact_bytes": 8554,
+    "artifact_lines": 189,
+    "tables": [
+      "visitors",
+      "wishes",
+      "ema",
+      "omikuji",
+      "events"
+    ],
+    "tables_with_fk": [
+      "wishes",
+      "ema",
+      "omikuji",
+      "events"
+    ],
+    "indexes": [
+      "idx_wishes_visitor_id",
+      "idx_wishes_date",
+      "idx_ema_wish_id",
+      "idx_omikuji_wish_id",
+      "idx_events_visitor_id"
+    ],
+    "seed_counts": {
+      "visitors": 20,
+      "wishes": 30,
+      "ema": 10,
+      "omikuji": 10,
+      "events": 3
+    },
+    "index_columns": [
+      [
+        "wishes",
+        "date",
+        "idx_wishes_date"
+      ],
+      [
+        "wishes",
+        "visitor_id",
+        "idx_wishes_visitor_id"
+      ],
+      [
+        "ema",
+        "wish_id",
+        "idx_ema_wish_id"
+      ],
+      [
+        "ema",
+        "wish_id",
+        "sqlite_autoindex_ema_1"
+      ],
+      [
+        "omikuji",
+        "wish_id",
+        "idx_omikuji_wish_id"
+      ],
+      [
+        "omikuji",
+        "wish_id",
+        "sqlite_autoindex_omikuji_1"
+      ],
+      [
+        "events",
+        "visitor_id",
+        "idx_events_visitor_id"
+      ]
+    ],
+    "fk_columns": [
+      [
+        "wishes",
+        "visitor_id"
+      ],
+      [
+        "ema",
+        "wish_id"
+      ],
+      [
+        "omikuji",
+        "wish_id"
+      ],
+      [
+        "events",
+        "visitor_id"
+      ]
+    ],
+    "fk_columns_without_index": [],
+    "reference_row_counts": {
+      "Q1": 10,
+      "Q2": 3,
+      "Q3": 3
+    },
+    "Q1_rows": 10,
+    "Q2_rows": 3,
+    "Q3_rows": 3
+  },
+  "details": {
+    "table_map": {
+      "visitors": "visitors",
+      "wishes": "wishes",
+      "ema": "ema",
+      "omikuji": "omikuji",
+      "events": "events"
+    },
+    "wishes_cols": {
+      "fk": "visitor_id",
+      "type": "type",
+      "date": "date",
+      "content": "content"
+    },
+    "valid_insert": "ok",
+    "invalid_enum_insert": "integrity",
+    "invalid_fk_insert": "integrity",
+    "omikuji_cols": {
+      "fk": "wish_id",
+      "level": "rank",
+      "claimed": "is_collected"
+    },
+    "claimed_distinct_values": [
+      "1",
+      "0"
+    ]
+  }
+}

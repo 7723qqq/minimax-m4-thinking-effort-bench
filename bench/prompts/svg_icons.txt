@@ -1,0 +1,15 @@
+请设计一套 12 个线性图标的 SVG 图标系统，主题为“博丽神社与幻想乡”，图标依次为：鸟居、赛钱箱、神社铃、纸垂、石灯笼、绘马、扫帚、提灯、神社本殿、枫叶、满月、狐狸面具。
+
+【硬性规范】
+1. 输出单个文件 icons.svg（UTF-8）。每个图标必须放在一个 <symbol id="icon-xxx" viewBox="0 0 24 24"> 中，id 使用英文短横线命名（如 icon-torii）。
+2. 全部图标统一：stroke-width="1.5"、stroke-linecap="round"、stroke-linejoin="round"、fill="none"，颜色统一使用 currentColor。
+3. 每个 <symbol> 内部只能使用 path / circle / rect / line / polyline / polygon，不得使用 <image>、<text> 或任何外链资源。
+4. 文件中必须包含一个 <g id="preview"> 预览区：用 <use href="#icon-xxx"> 把 12 个图标按 4×3 网格排开，并为每个图标写上中文标签（<text>，font-size 统一）。
+5. 不得出现任何外部引用（http://、https://、外部 xlink:href）。
+6. 根 <svg> 必须带 viewBox，且预览区在浏览器中打开后 12 个图标与标签都清晰可见。
+
+【设计要求】图标应具有一致的光学重量与留白，线条简洁，在 24px 尺寸下仍可辨识；同类元素（如所有图标的圆角处理）保持一致。
+
+【输出要求】把成果写入当前目录的 icons.svg；本题允许使用工具验证你的作品；不要创建其他文件。
+6. 为避免单次生成过长被网关中断，请分步实现：先写出能运行的最小版本（骨架 + 核心要素），
+   再用 Edit 分批追加细节，每次追加不超过 150 行；不要试图在一次回复里写完整份文件。

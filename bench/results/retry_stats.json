@@ -1,0 +1,116 @@
+{
+  "high": {
+    "transport_failures": [],
+    "retries": [
+      {
+        "reason": "backoff",
+        "failed_attempt": 1,
+        "next_attempt": 2,
+        "delay_ms": 559.4,
+        "error": "{\\\"kind\\\":\\\"connection\\\",\\\"message\\\":\\\"ECONNRESET: The socket connection was closed unexpectedly. For more information, pass `verbose: true` in the second argument to fetch()\\\",\\\"retryable\\\":true}"
+      }
+    ],
+    "step_retry_events": [
+      {
+        "step": 1,
+        "error_name": "APIConnectionError",
+        "error_message": "ECONNRESET: The socket connection was closed unexpectedly. For more information, pass `verbose: true` in the second argument to fetch()",
+        "failed_attempt": 1,
+        "next_attempt": 2
+      }
+    ],
+    "failed_step_stream_ms": [
+      21738
+    ],
+    "total_failed_stream_ms": 21738,
+    "n_transport_failures": 0,
+    "n_step_retries": 1,
+    "wasted_stream_s": 21.7
+  },
+  "xhigh": {
+    "transport_failures": [],
+    "retries": [
+      {
+        "reason": "backoff",
+        "failed_attempt": 1,
+        "next_attempt": 2,
+        "delay_ms": 529.3,
+        "error": "{\\\"kind\\\":\\\"status\\\",\\\"message\\\":\\\"unknown error, 100 (1000)\\\",\\\"requestId\\\":null,\\\"retryAfterMs\\\":null,\\\"headers\\\":{\\\"alb_receive_time\\\":\\\"1796658771.885\\\",\\\"alb_request_id\\\":\\\"702c0b939963c8f2ed620e"
+      },
+      {
+        "reason": "backoff",
+        "failed_attempt": 1,
+        "next_attempt": 2,
+        "delay_ms": 587.1,
+        "error": "{\\\"kind\\\":\\\"connection\\\",\\\"message\\\":\\\"ECONNRESET: The socket connection was closed unexpectedly. For more information, pass `verbose: true` in the second argument to fetch()\\\",\\\"retryable\\\":true}"
+      }
+    ],
+    "step_retry_events": [
+      {
+        "step": 3,
+        "error_name": "APIConnectionError",
+        "error_message": "ECONNRESET: The socket connection was closed unexpectedly. For more information, pass `verbose: true` in the second argument to fetch()",
+        "failed_attempt": 1,
+        "next_attempt": 2
+      },
+      {
+        "step": 2,
+        "error_name": "APIStatusError",
+        "error_message": "unknown error, 100 (1000)",
+        "failed_attempt": 1,
+        "next_attempt": 2
+      }
+    ],
+    "failed_step_stream_ms": [
+      163859,
+      348528
+    ],
+    "total_failed_stream_ms": 512387,
+    "n_transport_failures": 0,
+    "n_step_retries": 2,
+    "wasted_stream_s": 512.4
+  },
+  "max": {
+    "transport_failures": [],
+    "retries": [
+      {
+        "reason": "backoff",
+        "failed_attempt": 1,
+        "next_attempt": 2,
+        "delay_ms": 523.0,
+        "error": "{\\\"kind\\\":\\\"connection\\\",\\\"message\\\":\\\"ECONNRESET: The socket connection was closed unexpectedly. For more information, pass `verbose: true` in the second argument to fetch()\\\",\\\"retryable\\\":true}"
+      },
+      {
+        "reason": "backoff",
+        "failed_attempt": 1,
+        "next_attempt": 2,
+        "delay_ms": 569.0,
+        "error": "{\\\"kind\\\":\\\"connection\\\",\\\"message\\\":\\\"ECONNRESET: The socket connection was closed unexpectedly. For more information, pass `verbose: true` in the second argument to fetch()\\\",\\\"retryable\\\":true}"
+      }
+    ],
+    "step_retry_events": [
+      {
+        "step": 1,
+        "error_name": "APIConnectionError",
+        "error_message": "ECONNRESET: The socket connection was closed unexpectedly. For more information, pass `verbose: true` in the second argument to fetch()",
+        "failed_attempt": 1,
+        "next_attempt": 2
+      },
+      {
+        "step": 1,
+        "error_name": "APIConnectionError",
+        "error_message": "ECONNRESET: The socket connection was closed unexpectedly. For more information, pass `verbose: true` in the second argument to fetch()",
+        "failed_attempt": 1,
+        "next_attempt": 2
+      }
+    ],
+    "failed_step_stream_ms": [
+      420500,
+      1051687
+    ],
+    "total_failed_stream_ms": 1472187,
+    "n_transport_failures": 0,
+    "n_step_retries": 2,
+    "wasted_stream_s": 1472.2
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "design": "svg_icons",
+  "artifact": "icons.svg",
+  "hard_passed": 15,
+  "hard_total": 15,
+  "hard_failed": [],
+  "artifact_bytes": 12578,
+  "artifact_lines": null,
+  "screenshots": [
+    "shot_01200ms.png",
+    "shot_03000ms.png"
+  ],
+  "rubric_criteria": [
+    "一致性（线宽、圆角、光学重量、留白）",
+    "可辨识度（24px 下能否看出是什么）",
+    "美观度与主题贴合度",
+    "规范遵守（symbol/viewBox/stroke/currentColor/preview）"
+  ],
+  "static": {
+    "parse_ok": true,
+    "symbol_count": 12,
+    "symbols_have_viewbox_24": true,
+    "root_has_viewbox": true,
+    "stroke_width_values": [
+      "1.5"
+    ],
+    "fill_values": [
+      "none"
+    ],
+    "linecap_values": [
+      "round"
+    ],
+    "linejoin_values": [
+      "round"
+    ],
+    "symbols_clean_children": true,
+    "no_external_ref": true,
+    "has_preview_group": true,
+    "preview_use_count": 12,
+    "preview_label_count": 12,
+    "uses_current_color": true
+  },
+  "metrics": {
+    "probe_exit": 0,
+    "stroke_width_values": [
+      "1.5"
+    ],
+    "fill_values": [
+      "none"
+    ],
+    "linecap_values": [
+      "round"
+    ],
+    "linejoin_values": [
+      "round"
+    ],
+    "artifact_bytes": 12578,
+    "frame_stats": {
+      "size": [
+        1280,
+        720
+      ],
+      "distinct_colors": 473,
+      "stddev": [
+        21.39,
+        20.38,
+        19.1
+      ],
+      "mean": [
+        252.7,
+        252.8,
+        253.0
+      ]
+    }
+  },
+  "details": null
+}

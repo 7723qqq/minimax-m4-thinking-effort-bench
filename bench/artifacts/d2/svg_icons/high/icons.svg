@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 450" width="640" height="450" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif">
+  <title>博丽神社与幻想乡 · 线性图标系统</title>
+  <rect x="0" y="0" width="640" height="450" fill="#ffffff"/>
+
+  <defs>
+    <!-- 01 鸟居 -->
+    <symbol id="icon-torii" viewBox="0 0 24 24">
+      <path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M2.5 5 Q12 8.5 21.5 5"/>
+      <path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M4.5 11 H19.5"/>
+      <path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M7 6.3 V20.5"/>
+      <path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M17 6.3 V20.5"/>
+      <path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M12 8.4 V11"/>
+      <path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M5 20.5 H9"/>
+      <path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M15 20.5 H19"/>
+    </symbol>
+
+    <!-- 02 赛钱箱 -->
+    <symbol id="icon-saisen-bako" viewBox="0 0 24 24">
+      <circle fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" cx="12" cy="3.5" r="1.5"/>
+      <rect fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" x="2.5" y="7.5" width="19" height="4" rx="1"/>
+      <path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M7.25 7.5 V11.5"/>
+      <path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M12 7.5 V11.5"/>
+      <path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M16.75 7.5 V11.5"/>
+      <path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M3.5 11.5 V19.5 a1.5 1.5 0 0 0 1.5 1.5 H19 a1.5 1.5 0 0 0 1.5 -1.5 V11.5"/>
+    </symbol>
+
+    <!-- 03 神社铃 -->
+    <symbol id="icon-suzu" viewBox="0 0 24 24">
+      <path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M12 2 V6.5"/>
+      <circle fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" cx="12" cy="13" r="6.5"/>
+      <path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M12 15.5 V19.5"/>
+      <path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M9.25 15.5 H14.75"/>
+    </symbol>
+
+    <!-- 04 纸垂 -->
+    <symbol id="icon-shide" viewBox="0 0 24 24">
+      <path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M12 2 V4"/>
+      <path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M5.5 4 H15.5 V9.5 H18.5 V15 H15.5 V20.5 H5.5 V15 H8.5 V9.5 H5.5 Z"/>
+    </symbol>
+
+    <!-- 05 石灯笼 -->
+    <symbol id="icon-toro" viewBox="0 0 24 24">
+      <circle fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" cx="12" cy="3" r="1"/>
+      <polygon fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="4,9.5 12,5 20,9.5"/>
+      <path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M4 9.5 H20"/>
+      <path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M8 9.5 V15 H16 V9.5"/>
+      <path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M12 11.5 V13"/>
+      <path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M6 15 H18"/>
+      <path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M10.5 15 V19.5"/>
+      <path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M13.5 15 V19.5"/>
+      <path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M7.5 19.5 H16.5"/>
+      <path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M5.5 21.5 H18.5"/>
+    </symbol>
+
+    <!-- 06 绘马 -->
+    <symbol id="icon-ema" viewBox="0 0 24 24">
+      <path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M12 4 V2.5"/>
+      <path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M4 8.5 L12 4 L20 8.5 V19.5 a1.5 1.5 0 0 1 -1.5 1.5 H5.5 a1.5 1.5 0 0 1 -1.5 -1.5 Z"/>
+      <path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M4 11 H20"/>
+      <circle fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" cx="12" cy="16.2" r="2.2"/>
+    </symbol>
+
+    <!-- 07 扫帚 -->
+    <symbol id="icon-broom" viewBox="0 0 24 24">
+      <path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M20 3.5 L11 12"/>
+      <polygon fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="8.5,9.5 13.5,14.5 8.5,21.3 2.5,15.3"/>
+      <path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M6.1 11.8 L11.5 17.2"/>
+      <path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M11 12 L5.5 18.3"/>
+    </symbol>
+
+    <!-- 08 提灯 -->
+    <symbol id="icon-chochin" viewBox="0 0 24 24">
+      <path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M9.5 4.5 A2.5 2.5 0 0 1 14.5 4.5"/>
+      <rect fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" x="9" y="4.5" width="6" height="2.5" rx="0.75"/>
+      <path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M8.5 7 H15.5 C18.6 8.6 18.6 15.4 15.5 17 H8.5 C5.4 15.4 5.4 8.6 8.5 7 Z"/>
+      <path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M10.3 7 V17"/>
+      <path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M13.7 7 V17"/>
+      <rect fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" x="9" y="17" width="6" height="2.5" rx="0.75"/>
+      <path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M12 19.5 V21.5"/>
+    </symbol>
+
+    <!-- 09 神社本殿 -->
+    <symbol id="icon-honden" viewBox="0 0 24 24">
+      <path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M12 4 V2.5"/>
+      <path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M2.5 10.5 Q8 8.5 12 4 Q16 8.5 21.5 10.5 Z"/>
+      <path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M5 10.5 V18.5"/>
+      <path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M19 10.5 V18.5"/>
+      <path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M3 18.5 H21"/>
+      <path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M9.5 18.5 V13.5 H14.5 V18.5"/>
+      <path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M4.5 21 H19.5"/>
+    </symbol>
+
+    <!-- 10 枫叶 -->
+    <symbol id="icon-maple" viewBox="0 0 24 24">
+      <path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M12 17 L9.5 15.5 L5 16 L6.5 12.5 L3 9.5 L8 9.5 L8.5 6 L11 8 L12 2.5 L13 8 L15.5 6 L16 9.5 L21 9.5 L17.5 12.5 L19 16 L14.5 15.5 Z"/>
+      <path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M12 17 V21.5"/>
+    </symbol>
+
+    <!-- 11 满月 -->
+    <symbol id="icon-moon" viewBox="0 0 24 24">
+      <circle fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" cx="12" cy="12" r="9"/>
+      <circle fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" cx="9" cy="10" r="1.6"/>
+      <circle fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" cx="15" cy="14.5" r="1.2"/>
+      <circle fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" cx="9.5" cy="16" r="0.8"/>
+    </symbol>
+
+    <!-- 12 狐狸面具 -->
+    <symbol id="icon-kitsune" viewBox="0 0 24 24">
+      <path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M5 8.5 L4 3 L9 5.5 Q12 4.5 15 5.5 L20 3 L19 8.5 C19.5 13 16 18.5 12 21 C8 18.5 4.5 13 5 8.5 Z"/>
+      <path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M12 7.5 V9.5"/>
+      <path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M8 11 L10.5 12.5"/>
+      <path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M16 11 L13.5 12.5"/>
+      <path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M6.8 14 L8.8 15.2"/>
+      <path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M17.2 14 L15.2 15.2"/>
+    </symbol>
+  </defs>
+
+  <g id="preview" color="#1f2937">
+    <!-- 第 1 行 -->
+    <use href="#icon-torii" x="82" y="40" width="56" height="56"/>
+    <text x="110" y="128" font-size="14" text-anchor="middle" fill="currentColor">鸟居</text>
+    <use href="#icon-saisen-bako" x="222" y="40" width="56" height="56"/>
+    <text x="250" y="128" font-size="14" text-anchor="middle" fill="currentColor">赛钱箱</text>
+    <use href="#icon-suzu" x="362" y="40" width="56" height="56"/>
+    <text x="390" y="128" font-size="14" text-anchor="middle" fill="currentColor">神社铃</text>
+    <use href="#icon-shide" x="502" y="40" width="56" height="56"/>
+    <text x="530" y="128" font-size="14" text-anchor="middle" fill="currentColor">纸垂</text>
+
+    <!-- 第 2 行 -->
+    <use href="#icon-toro" x="82" y="170" width="56" height="56"/>
+    <text x="110" y="258" font-size="14" text-anchor="middle" fill="currentColor">石灯笼</text>
+    <use href="#icon-ema" x="222" y="170" width="56" height="56"/>
+    <text x="250" y="258" font-size="14" text-anchor="middle" fill="currentColor">绘马</text>
+    <use href="#icon-broom" x="362" y="170" width="56" height="56"/>
+    <text x="390" y="258" font-size="14" text-anchor="middle" fill="currentColor">扫帚</text>
+    <use href="#icon-chochin" x="502" y="170" width="56" height="56"/>
+    <text x="530" y="258" font-size="14" text-anchor="middle" fill="currentColor">提灯</text>
+
+    <!-- 第 3 行 -->
+    <use href="#icon-honden" x="82" y="300" width="56" height="56"/>
+    <text x="110" y="388" font-size="14" text-anchor="middle" fill="currentColor">神社本殿</text>
+    <use href="#icon-maple" x="222" y="300" width="56" height="56"/>
+    <text x="250" y="388" font-size="14" text-anchor="middle" fill="currentColor">枫叶</text>
+    <use href="#icon-moon" x="362" y="300" width="56" height="56"/>
+    <text x="390" y="388" font-size="14" text-anchor="middle" fill="currentColor">满月</text>
+    <use href="#icon-kitsune" x="502" y="300" width="56" height="56"/>
+    <text x="530" y="388" font-size="14" text-anchor="middle" fill="currentColor">狐狸面具</text>
+  </g>
+</svg>

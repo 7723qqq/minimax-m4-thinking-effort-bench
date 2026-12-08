@@ -1,0 +1,14 @@
+{
+  "design_id": "svg_icons",
+  "tier": "max",
+  "artifact": "icons.svg",
+  "artifact_bytes": 6629,
+  "files_created": [
+    [
+      "icons.svg",
+      6629
+    ]
+  ],
+  "out_tokens": 96740,
+  "wall_s": 822.26
+}

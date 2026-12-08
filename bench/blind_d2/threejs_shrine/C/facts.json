@@ -1,0 +1,159 @@
+{
+  "design": "threejs_shrine",
+  "artifact": "index.html",
+  "hard_passed": 18,
+  "hard_total": 18,
+  "hard_failed": [],
+  "artifact_bytes": 80993,
+  "artifact_lines": 853,
+  "screenshots": [
+    "drag_after.png",
+    "drag_before.png",
+    "shot_02000ms.png",
+    "shot_06000ms.png",
+    "shot_12000ms.png",
+    "shot_20000ms.png",
+    "shot_30000ms.png",
+    "wheel_after.png",
+    "wheel_before.png"
+  ],
+  "rubric_criteria": [
+    "构图与前后层次（底座、参道、庭院、本殿的高低关系）",
+    "神社要素完整度（鸟居/赛钱箱/注连绳/石灯笼/手水舍/绘马架/仓库等）",
+    "三渲二风格与配色（轮廓、材质干净度、色彩层次）",
+    "灵梦角色（红白巫女服、蝴蝶结、像素风、扫地与跳跃动作、影子）",
+    "动效与氛围（树叶/纸垂/铃绳/花瓣/云/灯笼/光点）",
+    "技术完成度（无报错、可拖拽旋转缩放、无 UI、性能）"
+  ],
+  "static": {
+    "has_canvas": true,
+    "no_external_url": true,
+    "importmap_local_three": true,
+    "no_ui_tags": true,
+    "no_ui_libs": true,
+    "has_raf": true,
+    "has_shadow": true,
+    "has_orbit_controls": true,
+    "has_pixel_character": true,
+    "keyword_coverage": 23,
+    "keyword_total": 23,
+    "keywords_found": [
+      "鸟居",
+      "赛钱箱",
+      "注连绳",
+      "纸垂",
+      "神社铃",
+      "台阶",
+      "石灯笼",
+      "树木",
+      "灌木",
+      "石块",
+      "围栏",
+      "手水舍",
+      "告示牌",
+      "绘马架",
+      "御神签",
+      "扫帚",
+      "落叶花瓣",
+      "仓库小屋",
+      "屋顶屋檐",
+      "门扉",
+      "木地板",
+      "灯笼",
+      "底座"
+    ],
+    "keywords_missing": []
+  },
+  "metrics": {
+    "shots": [
+      {
+        "t": 2000,
+        "file": "shot_02000ms.png"
+      },
+      {
+        "t": 6000,
+        "file": "shot_06000ms.png"
+      },
+      {
+        "t": 12000,
+        "file": "shot_12000ms.png"
+      },
+      {
+        "t": 20000,
+        "file": "shot_20000ms.png"
+      },
+      {
+        "t": 30000,
+        "file": "shot_30000ms.png"
+      }
+    ],
+    "probe_stdout_tail": "",
+    "probe_stderr_tail": "",
+    "probe_exit": 0,
+    "animation_diff_first_last": {
+      "changed_pct": 37.236,
+      "bbox": [
+        0,
+        33,
+        1280,
+        720
+      ],
+      "mean_abs_diff": 21.093
+    },
+    "animation_diff_mid": {
+      "changed_pct": 30.425,
+      "bbox": [
+        0,
+        33,
+        1280,
+        720
+      ],
+      "mean_abs_diff": 15.146
+    },
+    "frame_stats": {
+      "size": [
+        1280,
+        720
+      ],
+      "distinct_colors": 23452,
+      "stddev": [
+        55.98,
+        57.33,
+        64.41
+      ],
+      "mean": [
+        189.8,
+        192.3,
+        191.3
+      ]
+    },
+    "drag_diff": {
+      "changed_pct": 83.479,
+      "bbox": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "mean_abs_diff": 36.669
+    },
+    "wheel_diff": {
+      "changed_pct": 57.88,
+      "bbox": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "mean_abs_diff": 37.985
+    },
+    "keyword_coverage": 23,
+    "keyword_total": 23,
+    "keywords_missing": [],
+    "has_shadow_code": true,
+    "has_pixel_character_code": true,
+    "artifact_bytes": 80993,
+    "artifact_lines": 853
+  },
+  "details": null
+}

@@ -1,0 +1,365 @@
+{
+  "startedAt": "2026-12-07T18:04:41.291Z",
+  "root": "G:\\shiping\\.bench_tmp\\design_d2\\dashboard\\xhigh",
+  "page": "index.html",
+  "viewport": {
+    "width": 640,
+    "height": 900
+  },
+  "chrome": "C:/Program Files/Google/Chrome/Application/chrome.exe",
+  "consoleErrors": [],
+  "consoleWarnings": [],
+  "exceptions": [],
+  "requests": [
+    "http://127.0.0.1:64352/index.html",
+    "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNiIgaGVpZ2h0PSIxNSIgdmlld0JveD0iMCAwIDI0IDI0Ij48cGF0aCBmaWxsPSIjZmZmZmZmIiBkPSJNMjAgM2gtMVYxaC0ydjJIN1YxSDV2Mkg0Yy0xLjEgMC0yIC45LTIgMnYxNmMwIDEuMS45IDIgMiAyaDE2YzEuMSAwIDItLjkgMi0yVjVjMC0xLjEtLjktMi0yLTJ6bTAgMThINFY4aDE2djEzeiIvPjxwYXRoIGZpbGw9Im5vbmUiIGQ9Ik0wIDBoMjR2MjRIMHoiLz48L3N2Zz4=",
+    "http://127.0.0.1:64352/favicon.ico"
+  ],
+  "externalRequests": [],
+  "shots": [
+    {
+      "t": 1500,
+      "file": "shot_01500ms.png"
+    },
+    {
+      "t": 3500,
+      "file": "shot_03500ms.png"
+    }
+  ],
+  "interactions": {},
+  "probes": {
+    "title": "博丽神社 2026 年 10 月参拜与祈愿统计",
+    "readyState": "complete",
+    "canvasCount": 0,
+    "canvases": [],
+    "webgl": false,
+    "uiNodeCount": 20,
+    "uiNodes": [
+      {
+        "tag": "div",
+        "cls": "wrap",
+        "text": "博丽神社 · 2026 年 10 月参拜与祈愿统计\n      当前区间：2026-10-01 至 2026-10-30"
+      },
+      {
+        "tag": "header",
+        "cls": "top",
+        "text": "博丽神社 · 2026 年 10 月参拜与祈愿统计\n      当前区间：2026-10-01 至 2026-10-30"
+      },
+      {
+        "tag": "div",
+        "cls": "",
+        "text": "博丽神社 · 2026 年 10 月参拜与祈愿统计\n      当前区间：2026-10-01 至 2026-10-30"
+      },
+      {
+        "tag": "h1",
+        "cls": "",
+        "text": "博丽神社 · 2026 年 10 月参拜与祈愿统计"
+      },
+      {
+        "tag": "p",
+        "cls": "sub",
+        "text": "当前区间：2026-10-01 至 2026-10-30 · 有效记录 30 天"
+      },
+      {
+        "tag": "span",
+        "cls": "",
+        "text": "2026-10-01 至 2026-10-30"
+      },
+      {
+        "tag": "span",
+        "cls": "",
+        "text": "30"
+      },
+      {
+        "tag": "div",
+        "cls": "controls",
+        "text": "起始日期\n      结束日期\n      重置区间"
+      },
+      {
+        "tag": "label",
+        "cls": "",
+        "text": "起始日期"
+      },
+      {
+        "tag": "label",
+        "cls": "",
+        "text": "结束日期"
+      },
+      {
+        "tag": "button",
+        "cls": "",
+        "text": "重置区间"
+      },
+      {
+        "tag": "section",
+        "cls": "kpis",
+        "text": "参拜总人数4,894人\n    日均参拜163.1人/日\n    祈愿总件数2,607件\n    平均气温17.9°C\n"
+      },
+      {
+        "tag": "div",
+        "cls": "kpi",
+        "text": "参拜总人数4,894人"
+      },
+      {
+        "tag": "div",
+        "cls": "k",
+        "text": "参拜总人数"
+      },
+      {
+        "tag": "div",
+        "cls": "v",
+        "text": "4,894人"
+      },
+      {
+        "tag": "span",
+        "cls": "",
+        "text": "4,894"
+      },
+      {
+        "tag": "span",
+        "cls": "u",
+        "text": "人"
+      },
+      {
+        "tag": "div",
+        "cls": "kpi",
+        "text": "日均参拜163.1人/日"
+      },
+      {
+        "tag": "div",
+        "cls": "k",
+        "text": "日均参拜"
+      },
+      {
+        "tag": "div",
+        "cls": "v",
+        "text": "163.1人/日"
+      }
+    ],
+    "bodyChildren": [
+      "div",
+      "div",
+      "script"
+    ],
+    "dateInputs": [
+      "2026-10-01",
+      "2026-10-30"
+    ],
+    "svgs": [
+      {
+        "w": 263,
+        "h": 260,
+        "x": 35,
+        "y": 438,
+        "viewBox": "0 0 263 260",
+        "symbols": 0,
+        "uses": 0,
+        "texts": 11
+      },
+      {
+        "w": 263,
+        "h": 260,
+        "x": 342,
+        "y": 438,
+        "viewBox": "0 0 263 260",
+        "symbols": 0,
+        "uses": 0,
+        "texts": 20
+      },
+      {
+        "w": 263,
+        "h": 260,
+        "x": 35,
+        "y": 839,
+        "viewBox": "0 0 263 260",
+        "symbols": 0,
+        "uses": 0,
+        "texts": 6
+      },
+      {
+        "w": 263,
+        "h": 260,
+        "x": 342,
+        "y": 839,
+        "viewBox": "0 0 263 260",
+        "symbols": 0,
+        "uses": 0,
+        "texts": 12
+      }
+    ],
+    "rafCount": 0,
+    "pageErrors": [],
+    "scriptTags": 1,
+    "externalScripts": []
+  },
+  "finished": true,
+  "error": null,
+  "pageUrl": "http://127.0.0.1:64352/index.html",
+  "probesAfter": {
+    "title": "博丽神社 2026 年 10 月参拜与祈愿统计",
+    "readyState": "complete",
+    "canvasCount": 0,
+    "canvases": [],
+    "webgl": false,
+    "uiNodeCount": 20,
+    "uiNodes": [
+      {
+        "tag": "div",
+        "cls": "wrap",
+        "text": "博丽神社 · 2026 年 10 月参拜与祈愿统计\n      当前区间：2026-10-01 至 2026-10-30"
+      },
+      {
+        "tag": "header",
+        "cls": "top",
+        "text": "博丽神社 · 2026 年 10 月参拜与祈愿统计\n      当前区间：2026-10-01 至 2026-10-30"
+      },
+      {
+        "tag": "div",
+        "cls": "",
+        "text": "博丽神社 · 2026 年 10 月参拜与祈愿统计\n      当前区间：2026-10-01 至 2026-10-30"
+      },
+      {
+        "tag": "h1",
+        "cls": "",
+        "text": "博丽神社 · 2026 年 10 月参拜与祈愿统计"
+      },
+      {
+        "tag": "p",
+        "cls": "sub",
+        "text": "当前区间：2026-10-01 至 2026-10-30 · 有效记录 30 天"
+      },
+      {
+        "tag": "span",
+        "cls": "",
+        "text": "2026-10-01 至 2026-10-30"
+      },
+      {
+        "tag": "span",
+        "cls": "",
+        "text": "30"
+      },
+      {
+        "tag": "div",
+        "cls": "controls",
+        "text": "起始日期\n      结束日期\n      重置区间"
+      },
+      {
+        "tag": "label",
+        "cls": "",
+        "text": "起始日期"
+      },
+      {
+        "tag": "label",
+        "cls": "",
+        "text": "结束日期"
+      },
+      {
+        "tag": "button",
+        "cls": "",
+        "text": "重置区间"
+      },
+      {
+        "tag": "section",
+        "cls": "kpis",
+        "text": "参拜总人数4,894人\n    日均参拜163.1人/日\n    祈愿总件数2,607件\n    平均气温17.9°C\n"
+      },
+      {
+        "tag": "div",
+        "cls": "kpi",
+        "text": "参拜总人数4,894人"
+      },
+      {
+        "tag": "div",
+        "cls": "k",
+        "text": "参拜总人数"
+      },
+      {
+        "tag": "div",
+        "cls": "v",
+        "text": "4,894人"
+      },
+      {
+        "tag": "span",
+        "cls": "",
+        "text": "4,894"
+      },
+      {
+        "tag": "span",
+        "cls": "u",
+        "text": "人"
+      },
+      {
+        "tag": "div",
+        "cls": "kpi",
+        "text": "日均参拜163.1人/日"
+      },
+      {
+        "tag": "div",
+        "cls": "k",
+        "text": "日均参拜"
+      },
+      {
+        "tag": "div",
+        "cls": "v",
+        "text": "163.1人/日"
+      }
+    ],
+    "bodyChildren": [
+      "div",
+      "div",
+      "script"
+    ],
+    "dateInputs": [
+      "2026-10-01",
+      "2026-10-30"
+    ],
+    "svgs": [
+      {
+        "w": 263,
+        "h": 260,
+        "x": 35,
+        "y": 438,
+        "viewBox": "0 0 263 260",
+        "symbols": 0,
+        "uses": 0,
+        "texts": 11
+      },
+      {
+        "w": 263,
+        "h": 260,
+        "x": 342,
+        "y": 438,
+        "viewBox": "0 0 263 260",
+        "symbols": 0,
+        "uses": 0,
+        "texts": 20
+      },
+      {
+        "w": 263,
+        "h": 260,
+        "x": 35,
+        "y": 839,
+        "viewBox": "0 0 263 260",
+        "symbols": 0,
+        "uses": 0,
+        "texts": 6
+      },
+      {
+        "w": 263,
+        "h": 260,
+        "x": 342,
+        "y": 839,
+        "viewBox": "0 0 263 260",
+        "symbols": 0,
+        "uses": 0,
+        "texts": 12
+      }
+    ],
+    "rafCount": 0,
+    "pageErrors": [],
+    "scriptTags": 1,
+    "externalScripts": []
+  },
+  "rafTimes": [],
+  "finishedAt": "2026-12-07T18:04:45.199Z"
+}

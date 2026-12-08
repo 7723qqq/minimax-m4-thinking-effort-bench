@@ -1,0 +1,856 @@
+{
+  "meta": {
+    "title": "MiniMax-M4 三档思考强度实测",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+6%"
+  },
+  "segments": [
+    {
+      "id": "intro",
+      "narration": "同一个模型，同一道题，只改思考强度，差距到底有多大？我们把 MiniMax-M4 的 high、xhigh、max 三档各跑了一遍，用真实数据说话。",
+      "visual": {
+        "type": "title",
+        "kicker": "实测对比",
+        "title": "三档思考强度，差多少？",
+        "subtitle": "MiniMax-M4 · high / xhigh / max"
+      }
+    },
+    {
+      "id": "method",
+      "narration": "测试方法很干净：三档共用同一套隔离环境，同一份题面，只改思考档位这一项。每次运行都从会话日志里读出真实的输出 token、首字延迟和总耗时，答案由程序自动判分。",
+      "visual": {
+        "type": "bullets",
+        "heading": "测试方法",
+        "items": [
+          "三档共用同一套隔离环境",
+          "题面完全相同，只改 thinking effort",
+          "token 与耗时取自会话日志的真实记录",
+          "硬题由程序自动判分，设计题另做截图核验"
+        ],
+        "footer": "模型：MiniMax-M4（MiniMax Token Plan，anthropic 协议）"
+      }
+    },
+    {
+      "id": "baseline",
+      "narration": "先说一个反直觉的现象：简单题上三档没有区别。一道生日概率题，三档全部答对，输出 token 分别是 239、380、335，差别只在几百 token 量级。所以简单题测不出差距，真正的差别要看难题和设计题。",
+      "visual": {
+        "type": "cards",
+        "heading": "简单题：三档没有区别",
+        "cards": [
+          {
+            "tier": "high",
+            "title": "high",
+            "value": "239",
+            "lines": [
+              "输出 token",
+              "答对"
+            ]
+          },
+          {
+            "tier": "xhigh",
+            "title": "xhigh",
+            "value": "380",
+            "lines": [
+              "输出 token",
+              "答对"
+            ]
+          },
+          {
+            "tier": "max",
+            "title": "max",
+            "value": "335",
+            "lines": [
+              "输出 token",
+              "答对"
+            ]
+          }
+        ],
+        "note": "题目：一年 365 天，至少多少人才能让两人同生日的概率超过 50%"
+      }
+    },
+    {
+      "id": "hard_acc",
+      "narration": "先看 29 道硬题。high 答对 27 道，xhigh 答对 29 道，max 答对 29 道。最高的是xhigh、max，比最低的high高 7 个百分点。注意每道题每档只跑了一次，样本很小，这个正确率只能说明在这套题上的表现。",
+      "visual": {
+        "type": "cards",
+        "heading": "硬题：正确率与成本",
+        "cards": [
+          {
+            "tier": "high",
+            "title": "high",
+            "value": "27/29",
+            "lines": [
+              "正确率 93%",
+              "平均 3,702 token",
+              "平均 30 秒"
+            ]
+          },
+          {
+            "tier": "xhigh",
+            "title": "xhigh",
+            "value": "29/29",
+            "lines": [
+              "正确率 100%",
+              "平均 5,004 token",
+              "平均 39 秒"
+            ]
+          },
+          {
+            "tier": "max",
+            "title": "max",
+            "value": "29/29",
+            "lines": [
+              "正确率 100%",
+              "平均 6,858 token",
+              "平均 57 秒"
+            ]
+          }
+        ],
+        "note": "每题每档 1 次运行；工具调用被禁止，答案由程序判分"
+      }
+    },
+    {
+      "id": "hard_table",
+      "narration": "逐题看更清楚。在 29 道题里，有 2 道出现了分档差异；对勾是答对，叉是答错，后面是模型给出的答案。",
+      "visual": {
+        "type": "table",
+        "heading": "硬题逐题结果",
+        "columns": [
+          "题目",
+          "high",
+          "xhigh",
+          "max"
+        ],
+        "col_colors": [
+          "",
+          "high",
+          "xhigh",
+          "max"
+        ],
+        "rows": [
+          [
+            "六重 CRT",
+            {
+              "ok": false,
+              "text": "30029"
+            },
+            {
+              "ok": true,
+              "text": "29243"
+            },
+            {
+              "ok": true,
+              "text": "29243"
+            }
+          ],
+          [
+            "反转相加 a_45",
+            {
+              "ok": false,
+              "text": "1064110282937…"
+            },
+            {
+              "ok": true,
+              "text": "1348107051149…"
+            },
+            {
+              "ok": true,
+              "text": "1348107051149…"
+            }
+          ],
+          [
+            "40 项有理数和",
+            {
+              "ok": true,
+              "text": "4227828884959…"
+            },
+            {
+              "ok": true,
+              "text": "4227828884959…"
+            },
+            {
+              "ok": true,
+              "text": "4227828884959…"
+            }
+          ],
+          [
+            "25 匹马找最快 3 匹",
+            {
+              "ok": true,
+              "text": "7"
+            },
+            {
+              "ok": true,
+              "text": "7"
+            },
+            {
+              "ok": true,
+              "text": "7"
+            }
+          ],
+          [
+            "7^123456 mod 1000003",
+            {
+              "ok": true,
+              "text": "173848"
+            },
+            {
+              "ok": true,
+              "text": "173848"
+            },
+            {
+              "ok": true,
+              "text": "173848"
+            }
+          ],
+          [
+            "Σ n^n mod 1000",
+            {
+              "ok": true,
+              "text": "772"
+            },
+            {
+              "ok": true,
+              "text": "772"
+            },
+            {
+              "ok": true,
+              "text": "772"
+            }
+          ],
+          [
+            "25 项有理数和",
+            {
+              "ok": true,
+              "text": "5180664331/13…"
+            },
+            {
+              "ok": true,
+              "text": "5180664331/13…"
+            },
+            {
+              "ok": true,
+              "text": "5180664331/13…"
+            }
+          ],
+          [
+            "3^2024 mod 1000003",
+            {
+              "ok": true,
+              "text": "308029"
+            },
+            {
+              "ok": true,
+              "text": "308029"
+            },
+            {
+              "ok": true,
+              "text": "308029"
+            }
+          ]
+        ],
+        "note": "共 29 题，其中 2 题出现分档差异；此处列出这些题"
+      }
+    },
+    {
+      "id": "hard_tokens_by_task",
+      "narration": "再看每道题的输出 token。同一道题上三档的差距并不固定：有的题三档差不多，有的题 max 会多出好几倍。",
+      "visual": {
+        "type": "grouped_bars",
+        "heading": "硬题：逐题输出 token",
+        "categories": [
+          "CRT6",
+          "反转45",
+          "有理和40",
+          "25匹马",
+          "幂模大",
+          "Σn^n",
+          "有理和25",
+          "幂模"
+        ],
+        "series": [
+          {
+            "name": "high",
+            "values": [
+              214,
+              12061,
+              11951,
+              754,
+              21372,
+              7588,
+              5630,
+              7538
+            ]
+          },
+          {
+            "name": "xhigh",
+            "values": [
+              1375,
+              16979,
+              39199,
+              1876,
+              7841,
+              17299,
+              5240,
+              12314
+            ]
+          },
+          {
+            "name": "max",
+            "values": [
+              1183,
+              13358,
+              18056,
+              36764,
+              34876,
+              9036,
+              13417,
+              8176
+            ]
+          }
+        ],
+        "note": "每题每档 1 次运行"
+      }
+    },
+    {
+      "id": "hard_cost",
+      "narration": "能力之外还要看成本。平均输出 token：high 3,702，xhigh 5,004，max 6,858，max 大约是 high 的 1.9 倍。输出 token 里包含思考过程，所以它既是时间成本，也是钱。",
+      "visual": {
+        "type": "bars",
+        "heading": "硬题：平均输出 token（含思考）",
+        "unit": "每题平均",
+        "series": [
+          {
+            "tier": "high",
+            "label": "high",
+            "value": 3702.1
+          },
+          {
+            "tier": "xhigh",
+            "label": "xhigh",
+            "value": 5003.7
+          },
+          {
+            "tier": "max",
+            "label": "max",
+            "value": 6858.2
+          }
+        ],
+        "note": "输出 token 同时决定耗时与费用"
+      }
+    },
+    {
+      "id": "hard_time",
+      "narration": "耗时也跟着一起变。平均每题：high 30 秒、xhigh 39 秒、max 57 秒。思考越长，等待越久。",
+      "visual": {
+        "type": "bars",
+        "heading": "硬题：平均耗时",
+        "unit": "每题平均（秒）",
+        "series": [
+          {
+            "tier": "high",
+            "label": "high",
+            "value": 30.01
+          },
+          {
+            "tier": "xhigh",
+            "label": "xhigh",
+            "value": 39.32
+          },
+          {
+            "tier": "max",
+            "label": "max",
+            "value": 57.22
+          }
+        ],
+        "note": "顺序执行，避免并发干扰计时"
+      }
+    },
+    {
+      "id": "design_intro",
+      "narration": "接下来是设计题。设计题没有标准答案，我们给了 4 道：Three.js 神社场景、SVG 图标系统、SQLite 数据库设计、数据仪表盘。三档各写一份，然后真的跑起来检查。",
+      "visual": {
+        "type": "bullets",
+        "heading": "设计题：没有标准答案",
+        "items": [
+          "Three.js 神社场景",
+          "SVG 图标系统",
+          "SQLite 数据库设计",
+          "数据仪表盘"
+        ],
+        "footer": "评分分两层：自动硬检查 + 制作者盲评"
+      }
+    },
+    {
+      "id": "shrine_images",
+      "narration": "最有看点的是 Three.js 神社场景：同一份需求，三档各写一个，我们在无头浏览器里真的跑起来截图。左边到右边分别是 high、xhigh、max。",
+      "visual": {
+        "type": "images",
+        "heading": "Three.js 博丽神社：三档实跑截图",
+        "images": [
+          {
+            "tier": "high",
+            "label": "high",
+            "sub": "212,518 token · 42.1 分钟",
+            "path": "bench/design_scores/d2\\threejs_shrine\\high\\probe\\shot_12000ms.png"
+          },
+          {
+            "tier": "xhigh",
+            "label": "xhigh",
+            "sub": "178,912 token · 36.4 分钟",
+            "path": "bench/design_scores/d2\\threejs_shrine\\xhigh\\probe\\shot_12000ms.png"
+          },
+          {
+            "tier": "max",
+            "label": "max",
+            "sub": "257,576 token · 54.3 分钟",
+            "path": "bench/design_scores/d2\\threejs_shrine\\max\\probe\\shot_12000ms.png"
+          }
+        ],
+        "note": "同一视口 1280×720，页面加载后 12 秒截图"
+      }
+    },
+    {
+      "id": "shrine_motion",
+      "narration": "同一场景隔 28 秒再截一次，能看到灵梦换了位置、云在飘、灯笼在闪。三档的画面变化幅度：high 13.4%、xhigh 27.7%、max 37.2%，max 动得最多。",
+      "visual": {
+        "type": "filmstrip",
+        "heading": "同一场景的两个时间点",
+        "columns": [
+          {
+            "label": "high",
+            "color": [
+              74,
+              163,
+              255
+            ]
+          },
+          {
+            "label": "xhigh",
+            "color": [
+              176,
+              124,
+              255
+            ]
+          },
+          {
+            "label": "max",
+            "color": [
+              255,
+              122,
+              89
+            ]
+          }
+        ],
+        "rows": [
+          {
+            "label": "2 秒",
+            "images": [
+              "bench/design_scores/d2\\threejs_shrine\\high\\probe\\shot_02000ms.png",
+              "bench/design_scores/d2\\threejs_shrine\\xhigh\\probe\\shot_02000ms.png",
+              "bench/design_scores/d2\\threejs_shrine\\max\\probe\\shot_02000ms.png"
+            ]
+          },
+          {
+            "label": "30 秒",
+            "images": [
+              "bench/design_scores/d2\\threejs_shrine\\high\\probe\\shot_30000ms.png",
+              "bench/design_scores/d2\\threejs_shrine\\xhigh\\probe\\shot_30000ms.png",
+              "bench/design_scores/d2\\threejs_shrine\\max\\probe\\shot_30000ms.png"
+            ]
+          }
+        ],
+        "note": "同一视口 1280×720；变化幅度为 2 秒与 30 秒两张截图的像素差异"
+      }
+    },
+    {
+      "id": "design_table",
+      "narration": "先看自动硬检查：能否加载、有没有报错、有没有偷偷引用外部资源、拖拽和滚轮是否真的改变画面、页面里有没有多出 UI 元素。数字是通过项数除以总项数。",
+      "visual": {
+        "type": "table",
+        "heading": "设计题：自动硬检查",
+        "columns": [
+          "题目",
+          "high",
+          "xhigh",
+          "max"
+        ],
+        "col_colors": [
+          "",
+          "high",
+          "xhigh",
+          "max"
+        ],
+        "rows": [
+          [
+            "Three.js 神社场景",
+            {
+              "ok": true,
+              "text": "18/18"
+            },
+            {
+              "ok": true,
+              "text": "18/18"
+            },
+            {
+              "ok": true,
+              "text": "18/18"
+            }
+          ],
+          [
+            "SVG 图标系统",
+            {
+              "ok": true,
+              "text": "15/15"
+            },
+            {
+              "ok": true,
+              "text": "15/15"
+            },
+            {
+              "ok": true,
+              "text": "15/15"
+            }
+          ],
+          [
+            "SQLite 数据库设计",
+            {
+              "ok": true,
+              "text": "22/22"
+            },
+            {
+              "ok": true,
+              "text": "22/22"
+            },
+            {
+              "ok": true,
+              "text": "22/22"
+            }
+          ],
+          [
+            "数据仪表盘",
+            {
+              "ok": true,
+              "text": "17/17"
+            },
+            {
+              "ok": true,
+              "text": "17/17"
+            },
+            {
+              "ok": true,
+              "text": "17/17"
+            }
+          ]
+        ],
+        "note": "对勾表示该题全部硬检查通过"
+      }
+    },
+    {
+      "id": "design_rubric",
+      "narration": "再叠上一层主观评价：我把三份产物打乱、匿名之后按固定评分表打分，看完才揭晓对应关系；神社那一道因为评分前我已经看过带标签的截图，不算盲评。这一层是我自己的判断，不是独立评审。",
+      "visual": {
+        "type": "table",
+        "heading": "设计题：制作者盲评（每项 1–5 分）",
+        "columns": [
+          "题目",
+          "high",
+          "xhigh",
+          "max"
+        ],
+        "col_colors": [
+          "",
+          "high",
+          "xhigh",
+          "max"
+        ],
+        "rows": [
+          [
+            "Three.js 神社场景",
+            {
+              "text": "23/30"
+            },
+            {
+              "text": "25/30"
+            },
+            {
+              "text": "28/30"
+            }
+          ],
+          [
+            "SVG 图标系统",
+            {
+              "text": "17/20"
+            },
+            {
+              "text": "16/20"
+            },
+            {
+              "text": "20/20"
+            }
+          ],
+          [
+            "SQLite 数据库设计",
+            {
+              "text": "20/25"
+            },
+            {
+              "text": "22/25"
+            },
+            {
+              "text": "21/25"
+            }
+          ],
+          [
+            "数据仪表盘",
+            {
+              "text": "25/25"
+            },
+            {
+              "text": "24/25"
+            },
+            {
+              "text": "24/25"
+            }
+          ]
+        ],
+        "note": "自评口径：匿名化后打分，再对照映射表"
+      }
+    },
+    {
+      "id": "design_cost",
+      "narration": "设计题的 token 差距更明显。4 道题合计输出 token：high 298,440，xhigh 266,694，max 463,547，max 大约是 xhigh 的 1.7 倍。写一个大文件，思考预算的差别会被放大。",
+      "visual": {
+        "type": "bars",
+        "heading": "设计题：4 题合计输出 token",
+        "unit": "含思考与工具调用",
+        "series": [
+          {
+            "tier": "high",
+            "label": "high",
+            "value": 298440
+          },
+          {
+            "tier": "xhigh",
+            "label": "xhigh",
+            "value": 266694
+          },
+          {
+            "tier": "max",
+            "label": "max",
+            "value": 463547
+          }
+        ],
+        "note": "只统计三档都完成的题目；设计题三档并行生成，耗时不可跨档比较"
+      }
+    },
+    {
+      "id": "design_tokens_by_task",
+      "narration": "逐题看设计题的 token 消耗。差距最大的是SQLite 数据库设计：high 9,750、xhigh 19,302、max 29,054，相差 3.0 倍。思考预算的差别在每道题上并不一样。",
+      "visual": {
+        "type": "grouped_bars",
+        "heading": "设计题：逐题输出 token",
+        "categories": [
+          "神社场景",
+          "图标系统",
+          "数据库设计",
+          "仪表盘"
+        ],
+        "series": [
+          {
+            "name": "high",
+            "values": [
+              212518,
+              36446,
+              9750,
+              39726
+            ]
+          },
+          {
+            "name": "xhigh",
+            "values": [
+              178912,
+              34253,
+              19302,
+              34227
+            ]
+          },
+          {
+            "name": "max",
+            "values": [
+              257576,
+              96740,
+              29054,
+              80177
+            ]
+          }
+        ],
+        "note": "只统计三档都完成的题目"
+      }
+    },
+    {
+      "id": "variance",
+      "narration": "还要提醒一件事：同一道题、同一档位，两次运行的输出 token 并不相同。差距最大的是Σ n^n mod 1000的 xhigh 档，两次分别是 17,299 和 8,576 token，相差 2.0 倍。所以单次运行的数字只能当参考，趋势比绝对值更可信。",
+      "visual": {
+        "type": "table",
+        "heading": "同一题同一档，两次运行的输出 token",
+        "columns": [
+          "题目",
+          "high",
+          "xhigh",
+          "max"
+        ],
+        "col_colors": [
+          "",
+          "high",
+          "xhigh",
+          "max"
+        ],
+        "rows": [
+          [
+            "Σ n^n mod 1000",
+            {
+              "text": "7,588 / 10,150"
+            },
+            {
+              "text": "17,299 / 8,576"
+            },
+            {
+              "text": "9,036 / 11,842"
+            }
+          ],
+          [
+            "n! 末尾 2024 个 0",
+            {
+              "text": "749 / 1,050"
+            },
+            {
+              "text": "910 / 722"
+            },
+            {
+              "text": "577 / 1,018"
+            }
+          ]
+        ],
+        "note": "斜杠前后是两次独立运行的数值"
+      }
+    },
+    {
+      "id": "gateway",
+      "narration": "还有一个容易被忽略的成本：超长单次生成会被网关中断，high 重试 1 次，白白生成 0.4 分钟；xhigh 重试 2 次，白白生成 8.5 分钟；max 重试 2 次，白白生成 24.5 分钟，合计浪费 33.4 分钟。这不是模型能力问题，而是高思考档位在长任务上真实存在的代价。",
+      "visual": {
+        "type": "table",
+        "heading": "网关中断与重试",
+        "columns": [
+          "档位",
+          "重试次数",
+          "被浪费的生成时间"
+        ],
+        "col_colors": [
+          "",
+          "",
+          ""
+        ],
+        "rows": [
+          [
+            {
+              "text": "high",
+              "color": [
+                74,
+                163,
+                255
+              ]
+            },
+            "1",
+            "22 秒"
+          ],
+          [
+            {
+              "text": "xhigh",
+              "color": [
+                176,
+                124,
+                255
+              ]
+            },
+            "2",
+            "512 秒"
+          ],
+          [
+            {
+              "text": "max",
+              "color": [
+                255,
+                122,
+                89
+              ]
+            },
+            "2",
+            "1472 秒"
+          ]
+        ],
+        "note": "统计自各档隔离环境的 CLI 日志；中断后 CLI 会自动重试"
+      }
+    },
+    {
+      "id": "caveats",
+      "narration": "有五点必须说明。第一，每道题每档只跑一次，样本很小，结论只代表这套题。第二，设计题三档是并行生成的，耗时不能横向比较，所以成本只看 token。第三，设计题的评分包含我自己的判断，不是独立评审。第四，神社场景的主观分不是盲评，其余设计题是匿名盲评。第五，设计题题面后加了一句“分步实现”的说明，三档完全一致，用来规避网关中断。",
+      "visual": {
+        "type": "note",
+        "heading": "口径说明",
+        "text": "1. 每题每档只跑 1 次，样本小，结论只代表这套题\n2. 设计题三档并行生成，耗时不可跨档比较，成本只看 token\n3. 设计题评分 = 自动硬检查 + 制作者评审（非独立评审）\n4. 神社场景的主观分不是盲评，其余设计题为匿名盲评\n5. 设计题题面后附了一句“分步实现”说明，三档完全一致",
+        "small": "全部原始记录与评分脚本随视频一起交付，可复算"
+      }
+    },
+    {
+      "id": "conclusion",
+      "narration": "最后给结论。日常任务用 high，成本最低；需要攻坚时再升到xhigh、max；xhigh 相对 high：token 是 1.4 倍，正确率变化 +7 个百分点。换句话说：档位不是越高越好，而是要看任务难度和你的预算。",
+      "visual": {
+        "type": "cards",
+        "heading": "结论与选档建议",
+        "cards": [
+          {
+            "tier": "high",
+            "title": "high",
+            "value": "93%",
+            "lines": [
+              "硬题正确率",
+              "硬题均耗 30 秒",
+              "设计题硬检查 72/72"
+            ]
+          },
+          {
+            "tier": "xhigh",
+            "title": "xhigh",
+            "value": "100%",
+            "lines": [
+              "硬题正确率",
+              "硬题均耗 39 秒",
+              "设计题硬检查 72/72"
+            ]
+          },
+          {
+            "tier": "max",
+            "title": "max",
+            "value": "100%",
+            "lines": [
+              "硬题正确率",
+              "硬题均耗 57 秒",
+              "设计题硬检查 72/72"
+            ]
+          }
+        ],
+        "note": "正确率与成本请结合样本量理解"
+      }
+    },
+    {
+      "id": "end",
+      "narration": "以上就是这次实测的全部内容。测试脚本、原始记录和评分结果都放在项目目录里，可以自己复算。",
+      "visual": {
+        "type": "end",
+        "title": "实测结束",
+        "subtitle": "脚本与原始数据随项目交付，可复算"
+      }
+    }
+  ]
+}

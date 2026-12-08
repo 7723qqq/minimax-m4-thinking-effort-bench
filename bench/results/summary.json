@@ -1,0 +1,2757 @@
+{
+  "generated_at": "2026-12-08T02:06:26",
+  "hard_pass": [
+    "h1",
+    "h3",
+    "h4",
+    "h5",
+    "h6"
+  ],
+  "design_pass": "d2",
+  "hard": {
+    "per_task": {
+      "sumpow": {
+        "domain": "数论",
+        "difficulty": "medium-hard",
+        "high": {
+          "correct": true,
+          "out_tokens": 7588,
+          "wall_s": 69.41,
+          "ttft_ms": 2484,
+          "stream_ms": 66503,
+          "think_chars": 14632,
+          "finish_reason": "end_turn",
+          "used_tools": false,
+          "answer": "772",
+          "detail": "got=772 want=772"
+        },
+        "xhigh": {
+          "correct": true,
+          "out_tokens": 17299,
+          "wall_s": 149.22,
+          "ttft_ms": 1045,
+          "stream_ms": 147768,
+          "think_chars": 34312,
+          "finish_reason": "end_turn",
+          "used_tools": false,
+          "answer": "772",
+          "detail": "got=772 want=772"
+        },
+        "max": {
+          "correct": true,
+          "out_tokens": 9036,
+          "wall_s": 85.94,
+          "ttft_ms": 2707,
+          "stream_ms": 82829,
+          "think_chars": 18001,
+          "finish_reason": "end_turn",
+          "used_tools": false,
+          "answer": "772",
+          "detail": "got=772 want=772"
+        }
+      },
+      "factzeros": {
+        "domain": "数论",
+        "difficulty": "hard",
+        "xhigh": {
+          "correct": true,
+          "out_tokens": 910,
+          "wall_s": 11.17,
+          "ttft_ms": 1979,
+          "stream_ms": 8782,
+          "think_chars": 1780,
+          "finish_reason": "end_turn",
+          "used_tools": false,
+          "answer": "8110",
+          "detail": "got=8110 want=8110"
+        },
+        "max": {
+          "correct": true,
+          "out_tokens": 577,
+          "wall_s": 8.98,
+          "ttft_ms": 2738,
+          "stream_ms": 5827,
+          "think_chars": 1068,
+          "finish_reason": "end_turn",
+          "used_tools": false,
+          "answer": "8110",
+          "detail": "got=8110 want=8110"
+        },
+        "high": {
+          "correct": true,
+          "out_tokens": 749,
+          "wall_s": 9.55,
+          "ttft_ms": 2332,
+          "stream_ms": 6815,
+          "think_chars": 1469,
+          "finish_reason": "end_turn",
+          "used_tools": false,
+          "answer": "8110",
+          "detail": "got=8110 want=8110"
+        }
+      },
+      "horses": {
+        "domain": "逻辑推理",
+        "difficulty": "hard",
+        "max": {
+          "correct": true,
+          "out_tokens": 36764,
+          "wall_s": 423.3,
+          "ttft_ms": 1734,
+          "stream_ms": 421156,
+          "think_chars": 117039,
+          "finish_reason": "end_turn",
+          "used_tools": false,
+          "answer": "7",
+          "detail": "got=7 want=7"
+        },
+        "high": {
+          "correct": true,
+          "out_tokens": 754,
+          "wall_s": 15.31,
+          "ttft_ms": 2776,
+          "stream_ms": 10026,
+          "think_chars": 1564,
+          "finish_reason": "end_turn",
+          "used_tools": false,
+          "answer": "7",
+          "detail": "got=7 want=7"
+        },
+        "xhigh": {
+          "correct": true,
+          "out_tokens": 1876,
+          "wall_s": 27.37,
+          "ttft_ms": 2846,
+          "stream_ms": 24100,
+          "think_chars": 5143,
+          "finish_reason": "end_turn",
+          "used_tools": false,
+          "answer": "7",
+          "detail": "got=7 want=7"
+        }
+      },
+      "code_inv": {
+        "domain": "编程",
+        "difficulty": "hard",
+        "high": {
+          "correct": true,
+          "out_tokens": 597,
+          "wall_s": 7.67,
+          "ttft_ms": 2719,
+          "stream_ms": 4537,
+          "think_chars": 1358,
+          "finish_reason": "end_turn",
+          "used_tools": false,
+          "answer": null,
+          "detail": "all tests passed"
+        },
+        "xhigh": {
+          "correct": true,
+          "out_tokens": 635,
+          "wall_s": 7.39,
+          "ttft_ms": 2719,
+          "stream_ms": 4271,
+          "think_chars": 1291,
+          "finish_reason": "end_turn",
+          "used_tools": false,
+          "answer": null,
+          "detail": "all tests passed"
+        },
+        "max": {
+          "correct": true,
+          "out_tokens": 641,
+          "wall_s": 7.48,
+          "ttft_ms": 1774,
+          "stream_ms": 5302,
+          "think_chars": 1763,
+          "finish_reason": "end_turn",
+          "used_tools": false,
+          "answer": null,
+          "detail": "all tests passed"
+        }
+      },
+      "constraint_cn": {
+        "domain": "指令遵循",
+        "difficulty": "medium",
+        "xhigh": {
+          "correct": true,
+          "out_tokens": 1415,
+          "wall_s": 14.51,
+          "ttft_ms": 2178,
+          "stream_ms": 11907,
+          "think_chars": 2015,
+          "finish_reason": "end_turn",
+          "used_tools": false,
+          "answer": null,
+          "detail": "ok"
+        },
+        "max": {
+          "correct": true,
+          "out_tokens": 1754,
+          "wall_s": 16.75,
+          "ttft_ms": 3141,
+          "stream_ms": 13200,
+          "think_chars": 3211,
+          "finish_reason": "end_turn",
+          "used_tools": false,
+          "answer": null,
+          "detail": "ok"
+        },
+        "high": {
+          "correct": true,
+          "out_tokens": 1623,
+          "wall_s": 16.24,
+          "ttft_ms": 1969,
+          "stream_ms": 13865,
+          "think_chars": 2952,
+          "finish_reason": "end_turn",
+          "used_tools": false,
+          "answer": null,
+          "detail": "ok"
+        }
+      },
+      "constraint_num": {
+        "domain": "指令遵循",
+        "difficulty": "medium",
+        "max": {
+          "correct": true,
+          "out_tokens": 986,
+          "wall_s": 9.59,
+          "ttft_ms": 1321,
+          "stream_ms": 7853,
+          "think_chars": 1729,
+          "finish_reason": "end_turn",
+          "used_tools": false,
+          "answer": null,
+          "detail": "ok"
+        },
+        "high": {
+          "correct": true,
+          "out_tokens": 834,
+          "wall_s": 10.43,
+          "ttft_ms": 3105,
+          "stream_ms": 6907,
+          "think_chars": 1067,
+          "finish_reason": "end_turn",
+          "used_tools": false,
+          "answer": null,
+          "detail": "ok"
+        },
+        "xhigh": {
+          "correct": true,
+          "out_tokens": 940,
+          "wall_s": 9.39,
+          "ttft_ms": 1313,
+          "stream_ms": 7667,
+          "think_chars": 1717,
+          "finish_reason": "end_turn",
+          "used_tools": false,
+          "answer": null,
+          "detail": "ok"
+        }
+      },
+      "seg_tree": {
+        "domain": "编程",
+        "difficulty": "hard",
+        "high": {
+          "correct": true,
+          "out_tokens": 1272,
+          "wall_s": 10.64,
+          "ttft_ms": 1687,
+          "stream_ms": 8510,
+          "think_chars": 2065,
+          "finish_reason": "end_turn",
+          "used_tools": false,
+          "answer": null,
+          "detail": "all tests passed"
+        },
+        "xhigh": {
+          "correct": true,
+          "out_tokens": 1333,
+          "wall_s": 10.7,
+          "ttft_ms": 2285,
+          "stream_ms": 8017,
+          "think_chars": 2319,
+          "finish_reason": "end_turn",
+          "used_tools": false,
+          "answer": null,
+          "detail": "all tests passed"
+        },
+        "max": {
+          "correct": true,
+          "out_tokens": 1913,
+          "wall_s": 16.43,
+          "ttft_ms": 3054,
+          "stream_ms": 12964,
+          "think_chars": 4643,
+          "finish_reason": "end_turn",
+          "used_tools": false,
+          "answer": null,
+          "detail": "all tests passed"
+        }
+      },
+      "debug_minwin": {
+        "domain": "调试",
+        "difficulty": "hard",
+        "xhigh": {
+          "correct": true,
+          "out_tokens": 341,
+          "wall_s": 5.12,
+          "ttft_ms": 2168,
+          "stream_ms": 2523,
+          "think_chars": 530,
+          "finish_reason": "end_turn",
+          "used_tools": false,
+          "answer": null,
+          "detail": "all tests passed"
+        },
+        "max": {
+          "correct": true,
+          "out_tokens": 764,
+          "wall_s": 9.34,
+          "ttft_ms": 3192,
+          "stream_ms": 5748,
+          "think_chars": 2119,
+          "finish_reason": "end_turn",
+          "used_tools": false,
+          "answer": null,
+          "detail": "all tests passed"
+        },
+        "high": {
+          "correct": true,
+          "out_tokens": 355,
+          "wall_s": 5.06,
+          "ttft_ms": 1881,
+          "stream_ms": 2767,
+          "think_chars": 599,
+          "finish_reason": "end_turn",
+          "used_tools": false,
+          "answer": null,
+          "detail": "all tests passed"
+        }
+      },
+      "pell": {
+        "domain": "数论",
+        "difficulty": "hard",
+        "max": {
+          "correct": true,
+          "out_tokens": 623,
+          "wall_s": 10.07,
+          "ttft_ms": 4178,
+          "stream_ms": 5490,
+          "think_chars": 1098,
+          "finish_reason": "end_turn",
+          "used_tools": false,
+          "answer": "11",
+          "detail": "got=11 want=11"
+        },
+        "high": {
+          "correct": true,
+          "out_tokens": 448,
+          "wall_s": 7.16,
+          "ttft_ms": 3215,
+          "stream_ms": 3548,
+          "think_chars": 577,
+          "finish_reason": "end_turn",
+          "used_tools": false,
+          "answer": "11",
+          "detail": "got=11 want=11"
+        },
+        "xhigh": {
+          "correct": true,
+          "out_tokens": 759,
+          "wall_s": 9.19,
+          "ttft_ms": 2520,
+          "stream_ms": 6241,
+          "think_chars": 1320,
+          "finish_reason": "end_turn",
+          "used_tools": false,
+          "answer": "11",
+          "detail": "got=11 want=11"
+        }
+      },
+      "triples": {
+        "domain": "组合计数",
+        "difficulty": "hard",
+        "high": {
+          "correct": true,
+          "out_tokens": 3817,
+          "wall_s": 58.16,
+          "ttft_ms": 1353,
+          "stream_ms": 33412,
+          "think_chars": 6812,
+          "finish_reason": "end_turn",
+          "used_tools": false,
+          "answer": "42",
+          "detail": "got=42 want=42"
+        },
+        "xhigh": {
+          "correct": true,
+          "out_tokens": 5557,
+          "wall_s": 48.72,
+          "ttft_ms": 1378,
+          "stream_ms": 46891,
+          "think_chars": 11598,
+          "finish_reason": "end_turn",
+          "used_tools": false,
+          "answer": "42",
+          "detail": "got=42 want=42"
+        },
+        "max": {
+          "correct": true,
+          "out_tokens": 10376,
+          "wall_s": 90.01,
+          "ttft_ms": 2821,
+          "stream_ms": 86770,
+          "think_chars": 21149,
+          "finish_reason": "end_turn",
+          "used_tools": false,
+          "answer": "42",
+          "detail": "got=42 want=42"
+        }
+      },
+      "pow_tower": {
+        "domain": "数论",
+        "difficulty": "hard",
+        "high": {
+          "correct": true,
+          "out_tokens": 598,
+          "wall_s": 10.27,
+          "ttft_ms": 3962,
+          "stream_ms": 5860,
+          "think_chars": 1017,
+          "finish_reason": "end_turn",
+          "used_tools": false,
+          "answer": "343",
+          "detail": "got=343 want=343"
+        },
+        "xhigh": {
+          "correct": true,
+          "out_tokens": 1048,
+          "wall_s": 12.25,
+          "ttft_ms": 3257,
+          "stream_ms": 8580,
+          "think_chars": 1689,
+          "finish_reason": "end_turn",
+          "used_tools": false,
+          "answer": "343",
+          "detail": "got=343 want=343"
+        },
+        "max": {
+          "correct": true,
+          "out_tokens": 1252,
+          "wall_s": 11.56,
+          "ttft_ms": 1149,
+          "stream_ms": 10010,
+          "think_chars": 2309,
+          "finish_reason": "end_turn",
+          "used_tools": false,
+          "answer": "343",
+          "detail": "got=343 want=343"
+        }
+      },
+      "fact_sum_tail": {
+        "domain": "数论",
+        "difficulty": "hard",
+        "xhigh": {
+          "correct": true,
+          "out_tokens": 1770,
+          "wall_s": 14.73,
+          "ttft_ms": 1341,
+          "stream_ms": 12974,
+          "think_chars": 3303,
+          "finish_reason": "end_turn",
+          "used_tools": false,
+          "answer": "940313",
+          "detail": "got=940313 want=940313"
+        },
+        "max": {
+          "correct": true,
+          "out_tokens": 5451,
+          "wall_s": 44.34,
+          "ttft_ms": 1429,
+          "stream_ms": 42507,
+          "think_chars": 11351,
+          "finish_reason": "end_turn",
+          "used_tools": false,
+          "answer": "940313",
+          "detail": "got=940313 want=940313"
+        },
+        "high": {
+          "correct": true,
+          "out_tokens": 1588,
+          "wall_s": 13.73,
+          "ttft_ms": 1892,
+          "stream_ms": 11416,
+          "think_chars": 3009,
+          "finish_reason": "end_turn",
+          "used_tools": false,
+          "answer": "940313",
+          "detail": "got=940313 want=940313"
+        }
+      },
+      "cube_roots_mod": {
+        "domain": "数论",
+        "difficulty": "hard",
+        "max": {
+          "correct": true,
+          "out_tokens": 585,
+          "wall_s": 8.28,
+          "ttft_ms": 1425,
+          "stream_ms": 6404,
+          "think_chars": 1397,
+          "finish_reason": "end_turn",
+          "used_tools": false,
+          "answer": "3",
+          "detail": "got=3 want=3"
+        },
+        "high": {
+          "correct": true,
+          "out_tokens": 270,
+          "wall_s": 6.19,
+          "ttft_ms": 2650,
+          "stream_ms": 3082,
+          "think_chars": 446,
+          "finish_reason": "end_turn",
+          "used_tools": false,
+          "answer": "3",
+          "detail": "got=3 want=3"
+        },
+        "xhigh": {
+          "correct": true,
+          "out_tokens": 433,
+          "wall_s": 9.59,
+          "ttft_ms": 4819,
+          "stream_ms": 4192,
+          "think_chars": 815,
+          "finish_reason": "end_turn",
+          "used_tools": false,
+          "answer": "3",
+          "detail": "got=3 want=3"
+        }
+      },
+      "perms_noadj": {
+        "domain": "组合计数",
+        "difficulty": "hard",
+        "high": {
+          "correct": true,
+          "out_tokens": 1996,
+          "wall_s": 18.99,
+          "ttft_ms": 2404,
+          "stream_ms": 16156,
+          "think_chars": 3782,
+          "finish_reason": "end_turn",
+          "used_tools": false,
+          "answer": "479306",
+          "detail": "got=479306 want=479306"
+        },
+        "xhigh": {
+          "correct": true,
+          "out_tokens": 2522,
+          "wall_s": 23.35,
+          "ttft_ms": 1293,
+          "stream_ms": 21636,
+          "think_chars": 4400,
+          "finish_reason": "end_turn",
+          "used_tools": false,
+          "answer": "479306",
+          "detail": "got=479306 want=479306"
+        },
+        "max": {
+          "correct": true,
+          "out_tokens": 3924,
+          "wall_s": 32.26,
+          "ttft_ms": 1675,
+          "stream_ms": 30171,
+          "think_chars": 7520,
+          "finish_reason": "end_turn",
+          "used_tools": false,
+          "answer": "479306",
+          "detail": "got=479306 want=479306"
+        }
+      },
+      "digit_count_7": {
+        "domain": "组合计数",
+        "difficulty": "hard",
+        "xhigh": {
+          "correct": true,
+          "out_tokens": 436,
+          "wall_s": 6.14,
+          "ttft_ms": 1170,
+          "stream_ms": 4528,
+          "think_chars": 1014,
+          "finish_reason": "end_turn",
+          "used_tools": false,
+          "answer": "85232507580",
+          "detail": "got=85232507580 want=85232507580"
+        },
+        "max": {
+          "correct": true,
+          "out_tokens": 606,
+          "wall_s": 8.54,
+          "ttft_ms": 2529,
+          "stream_ms": 5552,
+          "think_chars": 1341,
+          "finish_reason": "end_turn",
+          "used_tools": false,
+          "answer": "85232507580",
+          "detail": "got=85232507580 want=85232507580"
+        },
+        "high": {
+          "correct": true,
+          "out_tokens": 3105,
+          "wall_s": 28.73,
+          "ttft_ms": 3470,
+          "stream_ms": 24824,
+          "think_chars": 6285,
+          "finish_reason": "end_turn",
+          "used_tools": false,
+          "answer": "85232507580",
+          "detail": "got=85232507580 want=85232507580"
+        }
+      },
+      "crt_noncoprime": {
+        "domain": "数论",
+        "difficulty": "hard",
+        "max": {
+          "correct": true,
+          "out_tokens": 231,
+          "wall_s": 5.39,
+          "ttft_ms": 2650,
+          "stream_ms": 2307,
+          "think_chars": 532,
+          "finish_reason": "end_turn",
+          "used_tools": false,
+          "answer": null,
+          "detail": "correctly answered 不存在 (raw: 不存在)"
+        },
+        "high": {
+          "correct": true,
+          "out_tokens": 135,
+          "wall_s": 4.83,
+          "ttft_ms": 3051,
+          "stream_ms": 1348,
+          "think_chars": 205,
+          "finish_reason": "end_turn",
+          "used_tools": false,
+          "answer": null,
+          "detail": "correctly answered 不存在 (raw: 不存在)"
+        },
+        "xhigh": {
+          "correct": true,
+          "out_tokens": 163,
+          "wall_s": 3.44,
+          "ttft_ms": 1107,
+          "stream_ms": 1873,
+          "think_chars": 286,
+          "finish_reason": "end_turn",
+          "used_tools": false,
+          "answer": null,
+          "detail": "correctly answered 不存在 (raw: 不存在)"
+        }
+      },
+      "mod_chain": {
+        "domain": "长链运算",
+        "difficulty": "very-hard",
+        "high": {
+          "correct": true,
+          "out_tokens": 2560,
+          "wall_s": 22.4,
+          "ttft_ms": 1323,
+          "stream_ms": 20565,
+          "think_chars": 4913,
+          "finish_reason": "end_turn",
+          "used_tools": false,
+          "answer": "399",
+          "detail": "got=399 want=399"
+        },
+        "xhigh": {
+          "correct": true,
+          "out_tokens": 2416,
+          "wall_s": 22.13,
+          "ttft_ms": 1746,
+          "stream_ms": 19923,
+          "think_chars": 4796,
+          "finish_reason": "end_turn",
+          "used_tools": false,
+          "answer": "399",
+          "detail": "got=399 want=399"
+        },
+        "max": {
+          "correct": true,
+          "out_tokens": 3561,
+          "wall_s": 26.06,
+          "ttft_ms": 1982,
+          "stream_ms": 23641,
+          "think_chars": 6855,
+          "finish_reason": "end_turn",
+          "used_tools": false,
+          "answer": "399",
+          "detail": "got=399 want=399"
+        }
+      },
+      "rational_sum": {
+        "domain": "精确有理数",
+        "difficulty": "very-hard",
+        "xhigh": {
+          "correct": true,
+          "out_tokens": 5240,
+          "wall_s": 40.6,
+          "ttft_ms": 2881,
+          "stream_ms": 37277,
+          "think_chars": 9998,
+          "finish_reason": "end_turn",
+          "used_tools": false,
+          "answer": "5180664331/13385572200",
+          "detail": "got=5180664331/13385572200 want=5180664331/13385572200"
+        },
+        "max": {
+          "correct": true,
+          "out_tokens": 13417,
+          "wall_s": 97.51,
+          "ttft_ms": 1445,
+          "stream_ms": 95545,
+          "think_chars": 26094,
+          "finish_reason": "end_turn",
+          "used_tools": false,
+          "answer": "5180664331/13385572200",
+          "detail": "got=5180664331/13385572200 want=5180664331/13385572200"
+        },
+        "high": {
+          "correct": true,
+          "out_tokens": 5630,
+          "wall_s": 43.89,
+          "ttft_ms": 2672,
+          "stream_ms": 40777,
+          "think_chars": 10938,
+          "finish_reason": "end_turn",
+          "used_tools": false,
+          "answer": "5180664331/13385572200",
+          "detail": "got=5180664331/13385572200 want=5180664331/13385572200"
+        }
+      },
+      "latin_fixed_row": {
+        "domain": "组合计数",
+        "difficulty": "very-hard",
+        "max": {
+          "correct": true,
+          "out_tokens": 241,
+          "wall_s": 4.65,
+          "ttft_ms": 1700,
+          "stream_ms": 2507,
+          "think_chars": 714,
+          "finish_reason": "end_turn",
+          "used_tools": false,
+          "answer": "1344",
+          "detail": "got=1344 want=1344"
+        },
+        "high": {
+          "correct": true,
+          "out_tokens": 259,
+          "wall_s": 5.29,
+          "ttft_ms": 2282,
+          "stream_ms": 2583,
+          "think_chars": 870,
+          "finish_reason": "end_turn",
+          "used_tools": false,
+          "answer": "1344",
+          "detail": "got=1344 want=1344"
+        },
+        "xhigh": {
+          "correct": true,
+          "out_tokens": 489,
+          "wall_s": 7.99,
+          "ttft_ms": 2771,
+          "stream_ms": 4773,
+          "think_chars": 1148,
+          "finish_reason": "end_turn",
+          "used_tools": false,
+          "answer": "1344",
+          "detail": "got=1344 want=1344"
+        }
+      },
+      "crt_chain": {
+        "domain": "数论",
+        "difficulty": "very-hard",
+        "high": {
+          "correct": false,
+          "out_tokens": 214,
+          "wall_s": 4.66,
+          "ttft_ms": 2244,
+          "stream_ms": 1971,
+          "think_chars": 354,
+          "finish_reason": "end_turn",
+          "used_tools": false,
+          "answer": "30029",
+          "detail": "got=30029 want=29243"
+        },
+        "xhigh": {
+          "correct": true,
+          "out_tokens": 1375,
+          "wall_s": 12.18,
+          "ttft_ms": 878,
+          "stream_ms": 10860,
+          "think_chars": 2413,
+          "finish_reason": "end_turn",
+          "used_tools": false,
+          "answer": "29243",
+          "detail": "got=29243 want=29243"
+        },
+        "max": {
+          "correct": true,
+          "out_tokens": 1183,
+          "wall_s": 11.31,
+          "ttft_ms": 3014,
+          "stream_ms": 7830,
+          "think_chars": 1934,
+          "finish_reason": "end_turn",
+          "used_tools": false,
+          "answer": "29243",
+          "detail": "got=29243 want=29243"
+        }
+      },
+      "rev_add": {
+        "domain": "长链运算",
+        "difficulty": "very-hard",
+        "xhigh": {
+          "correct": true,
+          "out_tokens": 1422,
+          "wall_s": 12.54,
+          "ttft_ms": 1851,
+          "stream_ms": 10255,
+          "think_chars": 2582,
+          "finish_reason": "end_turn",
+          "used_tools": false,
+          "answer": "937348843838",
+          "detail": "got=937348843838 want=937348843838"
+        },
+        "max": {
+          "correct": true,
+          "out_tokens": 2045,
+          "wall_s": 16.6,
+          "ttft_ms": 2734,
+          "stream_ms": 13387,
+          "think_chars": 3567,
+          "finish_reason": "end_turn",
+          "used_tools": false,
+          "answer": "937348843838",
+          "detail": "got=937348843838 want=937348843838"
+        },
+        "high": {
+          "correct": true,
+          "out_tokens": 1722,
+          "wall_s": 12.64,
+          "ttft_ms": 1186,
+          "stream_ms": 10926,
+          "think_chars": 2928,
+          "finish_reason": "end_turn",
+          "used_tools": false,
+          "answer": "937348843838",
+          "detail": "got=937348843838 want=937348843838"
+        }
+      },
+      "mod_square_chain": {
+        "domain": "长链运算",
+        "difficulty": "very-hard",
+        "max": {
+          "correct": true,
+          "out_tokens": 6680,
+          "wall_s": 43.21,
+          "ttft_ms": 1880,
+          "stream_ms": 40889,
+          "think_chars": 12950,
+          "finish_reason": "end_turn",
+          "used_tools": false,
+          "answer": "628300",
+          "detail": "got=628300 want=628300"
+        },
+        "high": {
+          "correct": true,
+          "out_tokens": 4245,
+          "wall_s": 28.32,
+          "ttft_ms": 2285,
+          "stream_ms": 25533,
+          "think_chars": 8127,
+          "finish_reason": "end_turn",
+          "used_tools": false,
+          "answer": "628300",
+          "detail": "got=628300 want=628300"
+        },
+        "xhigh": {
+          "correct": true,
+          "out_tokens": 4342,
+          "wall_s": 31.61,
+          "ttft_ms": 3342,
+          "stream_ms": 27703,
+          "think_chars": 8423,
+          "finish_reason": "end_turn",
+          "used_tools": false,
+          "answer": "628300",
+          "detail": "got=628300 want=628300"
+        }
+      },
+      "pow_mod_big": {
+        "domain": "数论",
+        "difficulty": "very-hard",
+        "high": {
+          "correct": true,
+          "out_tokens": 7538,
+          "wall_s": 51.44,
+          "ttft_ms": 3085,
+          "stream_ms": 47910,
+          "think_chars": 15595,
+          "finish_reason": "end_turn",
+          "used_tools": false,
+          "answer": "308029",
+          "detail": "got=308029 want=308029"
+        },
+        "xhigh": {
+          "correct": true,
+          "out_tokens": 12314,
+          "wall_s": 87.3,
+          "ttft_ms": 1707,
+          "stream_ms": 85162,
+          "think_chars": 26147,
+          "finish_reason": "end_turn",
+          "used_tools": false,
+          "answer": "308029",
+          "detail": "got=308029 want=308029"
+        },
+        "max": {
+          "correct": true,
+          "out_tokens": 8176,
+          "wall_s": 57.82,
+          "ttft_ms": 2864,
+          "stream_ms": 54427,
+          "think_chars": 16689,
+          "finish_reason": "end_turn",
+          "used_tools": false,
+          "answer": "308029",
+          "detail": "got=308029 want=308029"
+        }
+      },
+      "mod_chain_long": {
+        "domain": "长链运算",
+        "difficulty": "extreme",
+        "high": {
+          "correct": true,
+          "out_tokens": 5465,
+          "wall_s": 40.38,
+          "ttft_ms": 1494,
+          "stream_ms": 38407,
+          "think_chars": 10348,
+          "finish_reason": "end_turn",
+          "used_tools": false,
+          "answer": "328",
+          "detail": "got=328 want=328"
+        },
+        "xhigh": {
+          "correct": true,
+          "out_tokens": 5885,
+          "wall_s": 44.26,
+          "ttft_ms": 2713,
+          "stream_ms": 41084,
+          "think_chars": 11763,
+          "finish_reason": "end_turn",
+          "used_tools": false,
+          "answer": "328",
+          "detail": "got=328 want=328"
+        },
+        "max": {
+          "correct": true,
+          "out_tokens": 9971,
+          "wall_s": 69.6,
+          "ttft_ms": 1297,
+          "stream_ms": 67827,
+          "think_chars": 19091,
+          "finish_reason": "end_turn",
+          "used_tools": false,
+          "answer": "328",
+          "detail": "got=328 want=328"
+        }
+      },
+      "rational_sum_long": {
+        "domain": "精确有理数",
+        "difficulty": "extreme",
+        "xhigh": {
+          "correct": true,
+          "out_tokens": 39199,
+          "wall_s": 280.62,
+          "ttft_ms": 2303,
+          "stream_ms": 277810,
+          "think_chars": 81008,
+          "finish_reason": "end_turn",
+          "used_tools": false,
+          "answer": "42278288849598913/109530094869795600",
+          "detail": "got=42278288849598913/109530094869795600 want=42278288849598913/109530094869795600"
+        },
+        "max": {
+          "correct": true,
+          "out_tokens": 18056,
+          "wall_s": 136.46,
+          "ttft_ms": 1952,
+          "stream_ms": 134065,
+          "think_chars": 34057,
+          "finish_reason": "end_turn",
+          "used_tools": false,
+          "answer": "42278288849598913/109530094869795600",
+          "detail": "got=42278288849598913/109530094869795600 want=42278288849598913/109530094869795600"
+        },
+        "high": {
+          "correct": true,
+          "out_tokens": 11951,
+          "wall_s": 91.85,
+          "ttft_ms": 1448,
+          "stream_ms": 89980,
+          "think_chars": 23896,
+          "finish_reason": "end_turn",
+          "used_tools": false,
+          "answer": "42278288849598913/109530094869795600",
+          "detail": "got=42278288849598913/109530094869795600 want=42278288849598913/109530094869795600"
+        }
+      },
+      "crt_chain_long": {
+        "domain": "数论",
+        "difficulty": "extreme",
+        "max": {
+          "correct": true,
+          "out_tokens": 2500,
+          "wall_s": 21.46,
+          "ttft_ms": 2848,
+          "stream_ms": 18176,
+          "think_chars": 5131,
+          "finish_reason": "end_turn",
+          "used_tools": false,
+          "answer": "188677703",
+          "detail": "got=188677703 want=188677703"
+        },
+        "high": {
+          "correct": true,
+          "out_tokens": 1259,
+          "wall_s": 12.98,
+          "ttft_ms": 1318,
+          "stream_ms": 11241,
+          "think_chars": 2331,
+          "finish_reason": "end_turn",
+          "used_tools": false,
+          "answer": "188677703",
+          "detail": "got=188677703 want=188677703"
+        },
+        "xhigh": {
+          "correct": true,
+          "out_tokens": 2202,
+          "wall_s": 20.34,
+          "ttft_ms": 3036,
+          "stream_ms": 16845,
+          "think_chars": 4194,
+          "finish_reason": "end_turn",
+          "used_tools": false,
+          "answer": "188677703",
+          "detail": "got=188677703 want=188677703"
+        }
+      },
+      "rev_add_long": {
+        "domain": "长链运算",
+        "difficulty": "extreme",
+        "high": {
+          "correct": false,
+          "out_tokens": 12061,
+          "wall_s": 81.31,
+          "ttft_ms": 2166,
+          "stream_ms": 78718,
+          "think_chars": 22159,
+          "finish_reason": "end_turn",
+          "used_tools": false,
+          "answer": "10641102829372107431",
+          "detail": "got=10641102829372107431 want=13481070511497107431"
+        },
+        "xhigh": {
+          "correct": true,
+          "out_tokens": 16979,
+          "wall_s": 116.22,
+          "ttft_ms": 3210,
+          "stream_ms": 112585,
+          "think_chars": 32296,
+          "finish_reason": "end_turn",
+          "used_tools": false,
+          "answer": "13481070511497107431",
+          "detail": "got=13481070511497107431 want=13481070511497107431"
+        },
+        "max": {
+          "correct": true,
+          "out_tokens": 13358,
+          "wall_s": 89.89,
+          "ttft_ms": 1686,
+          "stream_ms": 87744,
+          "think_chars": 25074,
+          "finish_reason": "end_turn",
+          "used_tools": false,
+          "answer": "13481070511497107431",
+          "detail": "got=13481070511497107431 want=13481070511497107431"
+        }
+      },
+      "mod_square_chain_long": {
+        "domain": "长链运算",
+        "difficulty": "extreme",
+        "xhigh": {
+          "correct": true,
+          "out_tokens": 7966,
+          "wall_s": 47.08,
+          "ttft_ms": 2659,
+          "stream_ms": 43992,
+          "think_chars": 14974,
+          "finish_reason": "end_turn",
+          "used_tools": false,
+          "answer": "89351",
+          "detail": "got=89351 want=89351"
+        },
+        "max": {
+          "correct": true,
+          "out_tokens": 9340,
+          "wall_s": 56.23,
+          "ttft_ms": 1712,
+          "stream_ms": 54099,
+          "think_chars": 17916,
+          "finish_reason": "end_turn",
+          "used_tools": false,
+          "answer": "89351",
+          "detail": "got=89351 want=89351"
+        },
+        "high": {
+          "correct": true,
+          "out_tokens": 7355,
+          "wall_s": 44.56,
+          "ttft_ms": 978,
+          "stream_ms": 43140,
+          "think_chars": 14126,
+          "finish_reason": "end_turn",
+          "used_tools": false,
+          "answer": "89351",
+          "detail": "got=89351 want=89351"
+        }
+      },
+      "pow_mod_huge": {
+        "domain": "数论",
+        "difficulty": "extreme",
+        "max": {
+          "correct": true,
+          "out_tokens": 34876,
+          "wall_s": 240.37,
+          "ttft_ms": 2814,
+          "stream_ms": 237112,
+          "think_chars": 76543,
+          "finish_reason": "end_turn",
+          "used_tools": false,
+          "answer": "173848",
+          "detail": "got=173848 want=173848"
+        },
+        "high": {
+          "correct": true,
+          "out_tokens": 21372,
+          "wall_s": 138.12,
+          "ttft_ms": 1188,
+          "stream_ms": 136438,
+          "think_chars": 43638,
+          "finish_reason": "end_turn",
+          "used_tools": false,
+          "answer": "173848",
+          "detail": "got=173848 want=173848"
+        },
+        "xhigh": {
+          "correct": true,
+          "out_tokens": 7841,
+          "wall_s": 55.04,
+          "ttft_ms": 1862,
+          "stream_ms": 52749,
+          "think_chars": 16564,
+          "finish_reason": "end_turn",
+          "used_tools": false,
+          "answer": "173848",
+          "detail": "got=173848 want=173848"
+        }
+      }
+    },
+    "tiers": {
+      "high": {
+        "n_runs": 29,
+        "n_valid": 29,
+        "n_graded": 29,
+        "n_correct": 27,
+        "accuracy": 0.931,
+        "mean_out_tokens": 3702.1,
+        "median_out_tokens": 1623,
+        "total_out_tokens": 107360,
+        "mean_wall_s": 30.01,
+        "total_wall_s": 870.2,
+        "mean_ttft_ms": 2228.0,
+        "truncated": 0,
+        "used_tools": 0
+      },
+      "xhigh": {
+        "n_runs": 29,
+        "n_valid": 29,
+        "n_graded": 29,
+        "n_correct": 29,
+        "accuracy": 1.0,
+        "mean_out_tokens": 5003.7,
+        "median_out_tokens": 1770,
+        "total_out_tokens": 145107,
+        "mean_wall_s": 39.32,
+        "total_wall_s": 1140.2,
+        "mean_ttft_ms": 2220.0,
+        "truncated": 0,
+        "used_tools": 0
+      },
+      "max": {
+        "n_runs": 29,
+        "n_valid": 29,
+        "n_graded": 29,
+        "n_correct": 29,
+        "accuracy": 1.0,
+        "mean_out_tokens": 6858.2,
+        "median_out_tokens": 2500,
+        "total_out_tokens": 198887,
+        "mean_wall_s": 57.22,
+        "total_wall_s": 1659.4,
+        "mean_ttft_ms": 2257.0,
+        "truncated": 0,
+        "used_tools": 0
+      }
+    },
+    "task_ids": [
+      "sumpow",
+      "factzeros",
+      "horses",
+      "code_inv",
+      "constraint_cn",
+      "constraint_num",
+      "seg_tree",
+      "debug_minwin",
+      "pell",
+      "triples",
+      "pow_tower",
+      "fact_sum_tail",
+      "cube_roots_mod",
+      "perms_noadj",
+      "digit_count_7",
+      "crt_noncoprime",
+      "mod_chain",
+      "rational_sum",
+      "latin_fixed_row",
+      "crt_chain",
+      "rev_add",
+      "mod_square_chain",
+      "pow_mod_big",
+      "mod_chain_long",
+      "rational_sum_long",
+      "crt_chain_long",
+      "rev_add_long",
+      "mod_square_chain_long",
+      "pow_mod_huge"
+    ]
+  },
+  "design": {
+    "per_design": {
+      "threejs_shrine": {
+        "xhigh": {
+          "out_tokens": 178912,
+          "in_tokens": 12206452,
+          "wall_s": 2183.46,
+          "usage_steps": 72,
+          "tool_calls": 0,
+          "artifact_exists": true,
+          "artifact_bytes": 77775,
+          "finish_reason": "end_turn",
+          "files_created": [
+            "index.html"
+          ],
+          "hard_passed": 18,
+          "hard_total": 18,
+          "hard_failed": [],
+          "score_dir": "bench\\design_scores\\d2\\threejs_shrine\\xhigh",
+          "metrics": {
+            "shots": [
+              {
+                "t": 2000,
+                "file": "shot_02000ms.png"
+              },
+              {
+                "t": 6000,
+                "file": "shot_06000ms.png"
+              },
+              {
+                "t": 12000,
+                "file": "shot_12000ms.png"
+              },
+              {
+                "t": 20000,
+                "file": "shot_20000ms.png"
+              },
+              {
+                "t": 30000,
+                "file": "shot_30000ms.png"
+              }
+            ],
+            "probe_stdout_tail": "",
+            "probe_stderr_tail": "",
+            "probe_exit": 0,
+            "animation_diff_first_last": {
+              "changed_pct": 27.705,
+              "bbox": [
+                0,
+                0,
+                1280,
+                720
+              ],
+              "mean_abs_diff": 14.542
+            },
+            "animation_diff_mid": {
+              "changed_pct": 16.679,
+              "bbox": [
+                0,
+                0,
+                1280,
+                720
+              ],
+              "mean_abs_diff": 7.327
+            },
+            "frame_stats": {
+              "size": [
+                1280,
+                720
+              ],
+              "distinct_colors": 24865,
+              "stddev": [
+                49.7,
+                49.41,
+                55.67
+              ],
+              "mean": [
+                208.9,
+                203.9,
+                193.1
+              ]
+            },
+            "drag_diff": {
+              "changed_pct": 41.868,
+              "bbox": [
+                0,
+                0,
+                1280,
+                720
+              ],
+              "mean_abs_diff": 22.932
+            },
+            "wheel_diff": {
+              "changed_pct": 64.658,
+              "bbox": [
+                0,
+                0,
+                1280,
+                720
+              ],
+              "mean_abs_diff": 33.302
+            },
+            "keyword_coverage": 23,
+            "keyword_total": 23,
+            "keywords_missing": [],
+            "has_shadow_code": true,
+            "has_pixel_character_code": true,
+            "artifact_bytes": 77775,
+            "artifact_lines": 1097
+          },
+          "rubric_total": 25,
+          "rubric_max": 30,
+          "rubric_criteria": {
+            "构图与前后层次（底座、参道、庭院、本殿的高低关系）": 4,
+            "神社要素完整度（鸟居/赛钱箱/注连绳/石灯笼/手水舍/绘马架/仓库等）": 4,
+            "三渲二风格与配色（轮廓、材质干净度、色彩层次）": 4,
+            "灵梦角色（红白巫女服、蝴蝶结、像素风、扫地与跳跃动作、影子）": 4,
+            "动效与氛围（树叶/纸垂/铃绳/花瓣/云/灯笼/光点）": 4,
+            "技术完成度（无报错、可拖拽旋转缩放、无 UI、性能）": 5
+          },
+          "rubric_note": "构图均衡、要素齐全；动效中等（27.7%）"
+        },
+        "high": {
+          "out_tokens": 212518,
+          "in_tokens": 21580286,
+          "wall_s": 2528.86,
+          "usage_steps": 118,
+          "tool_calls": 0,
+          "artifact_exists": true,
+          "artifact_bytes": 85866,
+          "finish_reason": "end_turn",
+          "files_created": [
+            "index.html"
+          ],
+          "hard_passed": 18,
+          "hard_total": 18,
+          "hard_failed": [],
+          "score_dir": "bench\\design_scores\\d2\\threejs_shrine\\high",
+          "metrics": {
+            "shots": [
+              {
+                "t": 2000,
+                "file": "shot_02000ms.png"
+              },
+              {
+                "t": 6000,
+                "file": "shot_06000ms.png"
+              },
+              {
+                "t": 12000,
+                "file": "shot_12000ms.png"
+              },
+              {
+                "t": 20000,
+                "file": "shot_20000ms.png"
+              },
+              {
+                "t": 30000,
+                "file": "shot_30000ms.png"
+              }
+            ],
+            "probe_stdout_tail": "",
+            "probe_stderr_tail": "",
+            "probe_exit": 0,
+            "animation_diff_first_last": {
+              "changed_pct": 13.432,
+              "bbox": [
+                0,
+                0,
+                1280,
+                720
+              ],
+              "mean_abs_diff": 4.963
+            },
+            "animation_diff_mid": {
+              "changed_pct": 7.851,
+              "bbox": [
+                0,
+                0,
+                1280,
+                720
+              ],
+              "mean_abs_diff": 2.905
+            },
+            "frame_stats": {
+              "size": [
+                1280,
+                720
+              ],
+              "distinct_colors": 23846,
+              "stddev": [
+                57.44,
+                64.16,
+                76.33
+              ],
+              "mean": [
+                191.8,
+                198.3,
+                204.2
+              ]
+            },
+            "drag_diff": {
+              "changed_pct": 88.718,
+              "bbox": [
+                0,
+                0,
+                1280,
+                720
+              ],
+              "mean_abs_diff": 43.519
+            },
+            "wheel_diff": {
+              "changed_pct": 62.889,
+              "bbox": [
+                0,
+                0,
+                1280,
+                720
+              ],
+              "mean_abs_diff": 47.224
+            },
+            "keyword_coverage": 23,
+            "keyword_total": 23,
+            "keywords_missing": [],
+            "has_shadow_code": true,
+            "has_pixel_character_code": true,
+            "artifact_bytes": 85866,
+            "artifact_lines": 1276
+          },
+          "rubric_total": 23,
+          "rubric_max": 30,
+          "rubric_criteria": {
+            "构图与前后层次（底座、参道、庭院、本殿的高低关系）": 4,
+            "神社要素完整度（鸟居/赛钱箱/注连绳/石灯笼/手水舍/绘马架/仓库等）": 4,
+            "三渲二风格与配色（轮廓、材质干净度、色彩层次）": 4,
+            "灵梦角色（红白巫女服、蝴蝶结、像素风、扫地与跳跃动作、影子）": 3,
+            "动效与氛围（树叶/纸垂/铃绳/花瓣/云/灯笼/光点）": 3,
+            "技术完成度（无报错、可拖拽旋转缩放、无 UI、性能）": 5
+          },
+          "rubric_note": "底座石砌与木夹层最完整；灵梦偏小；动效幅度最小（13.4%）"
+        },
+        "max": {
+          "out_tokens": 257576,
+          "in_tokens": 21041223,
+          "wall_s": 3255.35,
+          "usage_steps": 97,
+          "tool_calls": 0,
+          "artifact_exists": true,
+          "artifact_bytes": 81845,
+          "finish_reason": "end_turn",
+          "files_created": [
+            "index.html"
+          ],
+          "hard_passed": 18,
+          "hard_total": 18,
+          "hard_failed": [],
+          "score_dir": "bench\\design_scores\\d2\\threejs_shrine\\max",
+          "metrics": {
+            "shots": [
+              {
+                "t": 2000,
+                "file": "shot_02000ms.png"
+              },
+              {
+                "t": 6000,
+                "file": "shot_06000ms.png"
+              },
+              {
+                "t": 12000,
+                "file": "shot_12000ms.png"
+              },
+              {
+                "t": 20000,
+                "file": "shot_20000ms.png"
+              },
+              {
+                "t": 30000,
+                "file": "shot_30000ms.png"
+              }
+            ],
+            "probe_stdout_tail": "",
+            "probe_stderr_tail": "",
+            "probe_exit": 0,
+            "animation_diff_first_last": {
+              "changed_pct": 37.236,
+              "bbox": [
+                0,
+                33,
+                1280,
+                720
+              ],
+              "mean_abs_diff": 21.093
+            },
+            "animation_diff_mid": {
+              "changed_pct": 30.425,
+              "bbox": [
+                0,
+                33,
+                1280,
+                720
+              ],
+              "mean_abs_diff": 15.146
+            },
+            "frame_stats": {
+              "size": [
+                1280,
+                720
+              ],
+              "distinct_colors": 23452,
+              "stddev": [
+                55.98,
+                57.33,
+                64.41
+              ],
+              "mean": [
+                189.8,
+                192.3,
+                191.3
+              ]
+            },
+            "drag_diff": {
+              "changed_pct": 83.479,
+              "bbox": [
+                0,
+                0,
+                1280,
+                720
+              ],
+              "mean_abs_diff": 36.669
+            },
+            "wheel_diff": {
+              "changed_pct": 57.88,
+              "bbox": [
+                0,
+                0,
+                1280,
+                720
+              ],
+              "mean_abs_diff": 37.985
+            },
+            "keyword_coverage": 23,
+            "keyword_total": 23,
+            "keywords_missing": [],
+            "has_shadow_code": true,
+            "has_pixel_character_code": true,
+            "artifact_bytes": 80993,
+            "artifact_lines": 853
+          },
+          "rubric_total": 28,
+          "rubric_max": 30,
+          "rubric_criteria": {
+            "构图与前后层次（底座、参道、庭院、本殿的高低关系）": 5,
+            "神社要素完整度（鸟居/赛钱箱/注连绳/石灯笼/手水舍/绘马架/仓库等）": 5,
+            "三渲二风格与配色（轮廓、材质干净度、色彩层次）": 4,
+            "灵梦角色（红白巫女服、蝴蝶结、像素风、扫地与跳跃动作、影子）": 4,
+            "动效与氛围（树叶/纸垂/铃绳/花瓣/云/灯笼/光点）": 5,
+            "技术完成度（无报错、可拖拽旋转缩放、无 UI、性能）": 5
+          },
+          "rubric_note": "道具最密（更多灯笼、手水舍、告示牌、立体云）；动效最强（37.2%）"
+        }
+      },
+      "svg_icons": {
+        "xhigh": {
+          "out_tokens": 34253,
+          "in_tokens": 649521,
+          "wall_s": 310.23,
+          "usage_steps": 14,
+          "tool_calls": 0,
+          "artifact_exists": true,
+          "artifact_bytes": 7065,
+          "finish_reason": "end_turn",
+          "files_created": [
+            "icons.svg"
+          ],
+          "hard_passed": 15,
+          "hard_total": 15,
+          "hard_failed": [],
+          "score_dir": "bench\\design_scores\\d2\\svg_icons\\xhigh",
+          "metrics": {
+            "probe_exit": 0,
+            "stroke_width_values": [
+              "1.5"
+            ],
+            "fill_values": [
+              "none"
+            ],
+            "linecap_values": [
+              "round"
+            ],
+            "linejoin_values": [
+              "round"
+            ],
+            "artifact_bytes": 7065,
+            "frame_stats": {
+              "size": [
+                1280,
+                720
+              ],
+              "distinct_colors": 221,
+              "stddev": [
+                18.69,
+                18.65,
+                18.69
+              ],
+              "mean": [
+                253.3,
+                253.3,
+                253.3
+              ]
+            }
+          },
+          "rubric_total": 16,
+          "rubric_max": 20,
+          "rubric_criteria": {
+            "一致性（线宽、圆角、光学重量、留白）": 4,
+            "可辨识度（24px 下能否看出是什么）": 4,
+            "美观度与主题贴合度": 3,
+            "规范遵守（symbol/viewBox/stroke/currentColor/preview）": 5
+          },
+          "rubric_note": "规范全部满足；赛钱箱用了十字、绘马用了心形，语义略偏"
+        },
+        "high": {
+          "out_tokens": 36446,
+          "in_tokens": 912807,
+          "wall_s": 322.53,
+          "usage_steps": 21,
+          "tool_calls": 0,
+          "artifact_exists": true,
+          "artifact_bytes": 12578,
+          "finish_reason": "end_turn",
+          "files_created": [
+            "icons.svg"
+          ],
+          "hard_passed": 15,
+          "hard_total": 15,
+          "hard_failed": [],
+          "score_dir": "bench\\design_scores\\d2\\svg_icons\\high",
+          "metrics": {
+            "probe_exit": 0,
+            "stroke_width_values": [
+              "1.5"
+            ],
+            "fill_values": [
+              "none"
+            ],
+            "linecap_values": [
+              "round"
+            ],
+            "linejoin_values": [
+              "round"
+            ],
+            "artifact_bytes": 12578,
+            "frame_stats": {
+              "size": [
+                1280,
+                720
+              ],
+              "distinct_colors": 473,
+              "stddev": [
+                21.39,
+                20.38,
+                19.1
+              ],
+              "mean": [
+                252.7,
+                252.8,
+                253.0
+              ]
+            }
+          },
+          "rubric_total": 17,
+          "rubric_max": 20,
+          "rubric_criteria": {
+            "一致性（线宽、圆角、光学重量、留白）": 4,
+            "可辨识度（24px 下能否看出是什么）": 4,
+            "美观度与主题贴合度": 4,
+            "规范遵守（symbol/viewBox/stroke/currentColor/preview）": 5
+          },
+          "rubric_note": "线宽统一、图标可辨认；纸垂与满月的造型略简略"
+        },
+        "max": {
+          "out_tokens": 96740,
+          "in_tokens": 2714135,
+          "wall_s": 822.26,
+          "usage_steps": 29,
+          "tool_calls": 0,
+          "artifact_exists": true,
+          "artifact_bytes": 6629,
+          "finish_reason": "end_turn",
+          "files_created": [
+            "icons.svg"
+          ],
+          "hard_passed": 15,
+          "hard_total": 15,
+          "hard_failed": [],
+          "score_dir": "bench\\design_scores\\d2\\svg_icons\\max",
+          "metrics": {
+            "probe_exit": 0,
+            "stroke_width_values": [
+              "1.5"
+            ],
+            "fill_values": [
+              "none"
+            ],
+            "linecap_values": [
+              "round"
+            ],
+            "linejoin_values": [
+              "round"
+            ],
+            "artifact_bytes": 6629,
+            "frame_stats": {
+              "size": [
+                1280,
+                720
+              ],
+              "distinct_colors": 1383,
+              "stddev": [
+                43.98,
+                44.3,
+                44.15
+              ],
+              "mean": [
+                241.0,
+                237.9,
+                232.2
+              ]
+            }
+          },
+          "rubric_total": 20,
+          "rubric_max": 20,
+          "rubric_criteria": {
+            "一致性（线宽、圆角、光学重量、留白）": 5,
+            "可辨识度（24px 下能否看出是什么）": 5,
+            "美观度与主题贴合度": 5,
+            "规范遵守（symbol/viewBox/stroke/currentColor/preview）": 5
+          },
+          "rubric_note": "细节最足（鸟居双梁、投币口、灯笼骨架、月面环形山），光学重量一致"
+        }
+      },
+      "sql_schema": {
+        "xhigh": {
+          "out_tokens": 19302,
+          "in_tokens": 495404,
+          "wall_s": 180.78,
+          "usage_steps": 15,
+          "tool_calls": 0,
+          "artifact_exists": true,
+          "artifact_bytes": 10687,
+          "finish_reason": "end_turn",
+          "files_created": [
+            "shrine_db.sql"
+          ],
+          "hard_passed": 22,
+          "hard_total": 22,
+          "hard_failed": [],
+          "score_dir": "bench\\design_scores\\d2\\sql_schema\\xhigh",
+          "metrics": {
+            "artifact_bytes": 10687,
+            "artifact_lines": 232,
+            "tables": [
+              "visitors",
+              "wishes",
+              "ema",
+              "omikuji",
+              "events"
+            ],
+            "tables_with_fk": [
+              "wishes",
+              "ema",
+              "omikuji",
+              "events"
+            ],
+            "indexes": [
+              "idx_wishes_visitor_id",
+              "idx_wishes_date",
+              "idx_ema_wish_id",
+              "idx_omikuji_wish_id",
+              "idx_events_leader_id"
+            ],
+            "seed_counts": {
+              "visitors": 23,
+              "wishes": 32,
+              "ema": 10,
+              "omikuji": 10,
+              "events": 4
+            },
+            "index_columns": [
+              [
+                "wishes",
+                "date",
+                "idx_wishes_date"
+              ],
+              [
+                "wishes",
+                "visitor_id",
+                "idx_wishes_visitor_id"
+              ],
+              [
+                "ema",
+                "wish_id",
+                "idx_ema_wish_id"
+              ],
+              [
+                "omikuji",
+                "wish_id",
+                "idx_omikuji_wish_id"
+              ],
+              [
+                "events",
+                "leader_id",
+                "idx_events_leader_id"
+              ]
+            ],
+            "fk_columns": [
+              [
+                "wishes",
+                "visitor_id"
+              ],
+              [
+                "ema",
+                "wish_id"
+              ],
+              [
+                "omikuji",
+                "wish_id"
+              ],
+              [
+                "events",
+                "leader_id"
+              ]
+            ],
+            "fk_columns_without_index": [],
+            "one_to_one_tables": [
+              "ema",
+              "omikuji"
+            ],
+            "reference_row_counts": {
+              "Q1": 10,
+              "Q2": 3,
+              "Q3": 4
+            },
+            "Q1_rows": 10,
+            "Q2_rows": 3,
+            "Q3_rows": 4
+          },
+          "rubric_total": 22,
+          "rubric_max": 25,
+          "rubric_criteria": {
+            "规范化与表结构合理性": 4,
+            "约束完整性（CHECK / 外键 / 一对一）": 5,
+            "索引合理性": 5,
+            "种子数据真实性": 4,
+            "三个查询的正确性与可读性": 4
+          },
+          "rubric_note": "日期用 GLOB+strftime 往返校验真实日历日；一对一用唯一索引；带事务"
+        },
+        "high": {
+          "out_tokens": 9750,
+          "in_tokens": 361464,
+          "wall_s": 106.32,
+          "usage_steps": 14,
+          "tool_calls": 0,
+          "artifact_exists": true,
+          "artifact_bytes": 8554,
+          "finish_reason": "end_turn",
+          "files_created": [
+            "shrine_db.sql"
+          ],
+          "hard_passed": 22,
+          "hard_total": 22,
+          "hard_failed": [],
+          "score_dir": "bench\\design_scores\\d2\\sql_schema\\high",
+          "metrics": {
+            "artifact_bytes": 8554,
+            "artifact_lines": 189,
+            "tables": [
+              "visitors",
+              "wishes",
+              "ema",
+              "omikuji",
+              "events"
+            ],
+            "tables_with_fk": [
+              "wishes",
+              "ema",
+              "omikuji",
+              "events"
+            ],
+            "indexes": [
+              "idx_wishes_visitor_id",
+              "idx_wishes_date",
+              "idx_ema_wish_id",
+              "idx_omikuji_wish_id",
+              "idx_events_visitor_id"
+            ],
+            "seed_counts": {
+              "visitors": 20,
+              "wishes": 30,
+              "ema": 10,
+              "omikuji": 10,
+              "events": 3
+            },
+            "index_columns": [
+              [
+                "wishes",
+                "date",
+                "idx_wishes_date"
+              ],
+              [
+                "wishes",
+                "visitor_id",
+                "idx_wishes_visitor_id"
+              ],
+              [
+                "ema",
+                "wish_id",
+                "idx_ema_wish_id"
+              ],
+              [
+                "ema",
+                "wish_id",
+                "sqlite_autoindex_ema_1"
+              ],
+              [
+                "omikuji",
+                "wish_id",
+                "idx_omikuji_wish_id"
+              ],
+              [
+                "omikuji",
+                "wish_id",
+                "sqlite_autoindex_omikuji_1"
+              ],
+              [
+                "events",
+                "visitor_id",
+                "idx_events_visitor_id"
+              ]
+            ],
+            "fk_columns": [
+              [
+                "wishes",
+                "visitor_id"
+              ],
+              [
+                "ema",
+                "wish_id"
+              ],
+              [
+                "omikuji",
+                "wish_id"
+              ],
+              [
+                "events",
+                "visitor_id"
+              ]
+            ],
+            "fk_columns_without_index": [],
+            "one_to_one_tables": [
+              "ema",
+              "omikuji"
+            ],
+            "reference_row_counts": {
+              "Q1": 10,
+              "Q2": 3,
+              "Q3": 3
+            },
+            "Q1_rows": 10,
+            "Q2_rows": 3,
+            "Q3_rows": 3
+          },
+          "rubric_total": 20,
+          "rubric_max": 25,
+          "rubric_criteria": {
+            "规范化与表结构合理性": 4,
+            "约束完整性（CHECK / 外键 / 一对一）": 4,
+            "索引合理性": 4,
+            "种子数据真实性": 4,
+            "三个查询的正确性与可读性": 4
+          },
+          "rubric_note": "结构干净、内联 UNIQUE、外键带级联动作；日期只校验格式"
+        },
+        "max": {
+          "out_tokens": 29054,
+          "in_tokens": 650923,
+          "wall_s": 275.92,
+          "usage_steps": 16,
+          "tool_calls": 0,
+          "artifact_exists": true,
+          "artifact_bytes": 12634,
+          "finish_reason": "end_turn",
+          "files_created": [
+            "shrine_db.sql"
+          ],
+          "hard_passed": 22,
+          "hard_total": 22,
+          "hard_failed": [],
+          "score_dir": "bench\\design_scores\\d2\\sql_schema\\max",
+          "metrics": {
+            "artifact_bytes": 12634,
+            "artifact_lines": 275,
+            "tables": [
+              "visitors",
+              "wishes",
+              "ema",
+              "omikuji",
+              "events"
+            ],
+            "tables_with_fk": [
+              "wishes",
+              "ema",
+              "omikuji",
+              "events"
+            ],
+            "indexes": [
+              "idx_wishes_visitor_id",
+              "idx_ema_wish_id",
+              "idx_omikuji_wish_id",
+              "idx_events_organizer_id",
+              "idx_wishes_date"
+            ],
+            "seed_counts": {
+              "visitors": 24,
+              "wishes": 36,
+              "ema": 15,
+              "omikuji": 13,
+              "events": 4
+            },
+            "index_columns": [
+              [
+                "wishes",
+                "date",
+                "idx_wishes_date"
+              ],
+              [
+                "wishes",
+                "visitor_id",
+                "idx_wishes_visitor_id"
+              ],
+              [
+                "ema",
+                "wish_id",
+                "idx_ema_wish_id"
+              ],
+              [
+                "ema",
+                "wish_id",
+                "sqlite_autoindex_ema_1"
+              ],
+              [
+                "omikuji",
+                "wish_id",
+                "idx_omikuji_wish_id"
+              ],
+              [
+                "omikuji",
+                "wish_id",
+                "sqlite_autoindex_omikuji_1"
+              ],
+              [
+                "events",
+                "organizer_id",
+                "idx_events_organizer_id"
+              ]
+            ],
+            "fk_columns": [
+              [
+                "wishes",
+                "visitor_id"
+              ],
+              [
+                "ema",
+                "wish_id"
+              ],
+              [
+                "omikuji",
+                "wish_id"
+              ],
+              [
+                "events",
+                "organizer_id"
+              ]
+            ],
+            "fk_columns_without_index": [],
+            "one_to_one_tables": [
+              "ema",
+              "omikuji"
+            ],
+            "reference_row_counts": {
+              "Q1": 10,
+              "Q2": 3,
+              "Q3": 3
+            },
+            "Q1_rows": 10,
+            "Q2_rows": 3,
+            "Q3_rows": 3
+          },
+          "rubric_total": 21,
+          "rubric_max": 25,
+          "rubric_criteria": {
+            "规范化与表结构合理性": 4,
+            "约束完整性（CHECK / 外键 / 一对一）": 4,
+            "索引合理性": 4,
+            "种子数据真实性": 5,
+            "三个查询的正确性与可读性": 4
+          },
+          "rubric_note": "注释最详尽、种子数据量最大最真实；外键缺少级联动作"
+        }
+      },
+      "dashboard": {
+        "xhigh": {
+          "out_tokens": 34227,
+          "in_tokens": 1520735,
+          "wall_s": 317.66,
+          "usage_steps": 30,
+          "tool_calls": 0,
+          "artifact_exists": true,
+          "artifact_bytes": 25869,
+          "finish_reason": "end_turn",
+          "files_created": [
+            "index.html"
+          ],
+          "hard_passed": 17,
+          "hard_total": 17,
+          "hard_failed": [],
+          "score_dir": "bench\\design_scores\\d2\\dashboard\\xhigh",
+          "metrics": {
+            "probe_exit": 0,
+            "canvas_count": 0,
+            "svg_count": 4,
+            "svgs": [
+              {
+                "w": 270,
+                "h": 260,
+                "x": 35,
+                "y": 275,
+                "viewBox": "0 0 270 260",
+                "symbols": 0,
+                "uses": 0,
+                "texts": 11
+              },
+              {
+                "w": 270,
+                "h": 260,
+                "x": 349,
+                "y": 275,
+                "viewBox": "0 0 270 260",
+                "symbols": 0,
+                "uses": 0,
+                "texts": 20
+              },
+              {
+                "w": 270,
+                "h": 260,
+                "x": 662,
+                "y": 275,
+                "viewBox": "0 0 270 260",
+                "symbols": 0,
+                "uses": 0,
+                "texts": 6
+              },
+              {
+                "w": 270,
+                "h": 260,
+                "x": 976,
+                "y": 275,
+                "viewBox": "0 0 270 260",
+                "symbols": 0,
+                "uses": 0,
+                "texts": 12
+              }
+            ],
+            "date_inputs": [
+              "2026-10-01",
+              "2026-10-30"
+            ],
+            "ui_node_count": 20,
+            "chart_types_hint": 8,
+            "artifact_bytes": 25869,
+            "artifact_lines": 722,
+            "setdates_result": {
+              "ok": true,
+              "count": 2
+            },
+            "setdates_diff": {
+              "changed_pct": 3.267,
+              "bbox": [
+                35,
+                66,
+                1220,
+                629
+              ],
+              "mean_abs_diff": 2.462
+            },
+            "hover_tooltip_detected": true,
+            "hover_tooltip_text": "2026-10-05 周一参拜人数：128 人天气：阴 · 气温 19.4 °C祈愿合计：90 件",
+            "hover_points": 42,
+            "hover_diff": {
+              "changed_pct": 0.0,
+              "bbox": null,
+              "mean_abs_diff": 0.0
+            },
+            "frame_stats": {
+              "size": [
+                1280,
+                720
+              ],
+              "distinct_colors": 3821,
+              "stddev": [
+                37.66,
+                39.03,
+                45.98
+              ],
+              "mean": [
+                30.5,
+                36.3,
+                45.3
+              ]
+            },
+            "narrow_frame_stats": {
+              "size": [
+                640,
+                900
+              ],
+              "distinct_colors": 2815,
+              "stddev": [
+                37.14,
+                37.83,
+                46.47
+              ],
+              "mean": [
+                30.4,
+                35.9,
+                45.6
+              ]
+            },
+            "layout_main": {
+              "n_charts": 4,
+              "distinct_rows": 1,
+              "distinct_cols": 4
+            },
+            "layout_narrow": {
+              "n_charts": 4,
+              "distinct_rows": 2,
+              "distinct_cols": 2
+            }
+          },
+          "rubric_total": 24,
+          "rubric_max": 25,
+          "rubric_criteria": {
+            "信息层级与可读性（标题、图例、坐标轴、单位）": 5,
+            "图表正确性（4 类图表是否与数据一致）": 5,
+            "交互可用性（日期筛选联动、hover 提示）": 4,
+            "视觉统一与配色": 5,
+            "响应式表现": 5
+          },
+          "rubric_note": "5 张 KPI 卡片 + 重置按钮 + 数据来源脚注；交互略少"
+        },
+        "high": {
+          "out_tokens": 39726,
+          "in_tokens": 1409875,
+          "wall_s": 336.04,
+          "usage_steps": 25,
+          "tool_calls": 0,
+          "artifact_exists": true,
+          "artifact_bytes": 27035,
+          "finish_reason": "end_turn",
+          "files_created": [
+            "index.html"
+          ],
+          "hard_passed": 17,
+          "hard_total": 17,
+          "hard_failed": [],
+          "score_dir": "bench\\design_scores\\d2\\dashboard\\high",
+          "metrics": {
+            "probe_exit": 0,
+            "canvas_count": 0,
+            "svg_count": 5,
+            "svgs": [
+              {
+                "w": 42,
+                "h": 42,
+                "x": 20,
+                "y": 28,
+                "viewBox": "0 0 42 42",
+                "symbols": 0,
+                "uses": 0,
+                "texts": 0
+              },
+              {
+                "w": 268,
+                "h": 260,
+                "x": 35,
+                "y": 378,
+                "viewBox": "0 0 268 260",
+                "symbols": 0,
+                "uses": 0,
+                "texts": 10
+              },
+              {
+                "w": 268,
+                "h": 260,
+                "x": 349,
+                "y": 378,
+                "viewBox": "0 0 268 260",
+                "symbols": 0,
+                "uses": 0,
+                "texts": 20
+              },
+              {
+                "w": 268,
+                "h": 260,
+                "x": 663,
+                "y": 378,
+                "viewBox": "0 0 268 260",
+                "symbols": 0,
+                "uses": 0,
+                "texts": 2
+              },
+              {
+                "w": 268,
+                "h": 260,
+                "x": 977,
+                "y": 378,
+                "viewBox": "0 0 268 260",
+                "symbols": 0,
+                "uses": 0,
+                "texts": 13
+              }
+            ],
+            "date_inputs": [
+              "2026-10-01",
+              "2026-10-30"
+            ],
+            "ui_node_count": 20,
+            "chart_types_hint": 8,
+            "artifact_bytes": 27035,
+            "artifact_lines": 803,
+            "setdates_result": {
+              "ok": true,
+              "count": 2
+            },
+            "setdates_diff": {
+              "changed_pct": 2.956,
+              "bbox": [
+                35,
+                129,
+                1240,
+                682
+              ],
+              "mean_abs_diff": 2.036
+            },
+            "hover_tooltip_detected": true,
+            "hover_tooltip_text": "2026-10-05（周一）参拜128 人天气阴 · 19.4°C祈愿90 件",
+            "hover_points": 40,
+            "hover_diff": {
+              "changed_pct": 0.0,
+              "bbox": null,
+              "mean_abs_diff": 0.0
+            },
+            "frame_stats": {
+              "size": [
+                1280,
+                720
+              ],
+              "distinct_colors": 6278,
+              "stddev": [
+                42.94,
+                35.05,
+                33.0
+              ],
+              "mean": [
+                33.7,
+                36.0,
+                45.7
+              ]
+            },
+            "narrow_frame_stats": {
+              "size": [
+                640,
+                900
+              ],
+              "distinct_colors": 5258,
+              "stddev": [
+                38.61,
+                32.57,
+                30.01
+              ],
+              "mean": [
+                32.3,
+                34.8,
+                44.8
+              ]
+            },
+            "layout_main": {
+              "n_charts": 4,
+              "distinct_rows": 1,
+              "distinct_cols": 4
+            },
+            "layout_narrow": {
+              "n_charts": 4,
+              "distinct_rows": 2,
+              "distinct_cols": 2
+            }
+          },
+          "rubric_total": 25,
+          "rubric_max": 25,
+          "rubric_criteria": {
+            "信息层级与可读性（标题、图例、坐标轴、单位）": 5,
+            "图表正确性（4 类图表是否与数据一致）": 5,
+            "交互可用性（日期筛选联动、hover 提示）": 5,
+            "视觉统一与配色": 5,
+            "响应式表现": 5
+          },
+          "rubric_note": "控制条带全月/上旬/中旬/下旬快捷筛选，信息层级最完整"
+        },
+        "max": {
+          "out_tokens": 80177,
+          "in_tokens": 2246801,
+          "wall_s": 720.7,
+          "usage_steps": 24,
+          "tool_calls": 0,
+          "artifact_exists": true,
+          "artifact_bytes": 30113,
+          "finish_reason": "end_turn",
+          "files_created": [
+            "index.html"
+          ],
+          "hard_passed": 17,
+          "hard_total": 17,
+          "hard_failed": [],
+          "score_dir": "bench\\design_scores\\d2\\dashboard\\max",
+          "metrics": {
+            "probe_exit": 0,
+            "canvas_count": 0,
+            "svg_count": 5,
+            "svgs": [
+              {
+                "w": 44,
+                "h": 44,
+                "x": 20,
+                "y": 31,
+                "viewBox": "0 0 48 48",
+                "symbols": 0,
+                "uses": 0,
+                "texts": 0
+              },
+              {
+                "w": 270,
+                "h": 244,
+                "x": 35,
+                "y": 278,
+                "viewBox": "0 0 270 244",
+                "symbols": 0,
+                "uses": 0,
+                "texts": 10
+              },
+              {
+                "w": 270,
+                "h": 244,
+                "x": 349,
+                "y": 278,
+                "viewBox": "0 0 270 244",
+                "symbols": 0,
+                "uses": 0,
+                "texts": 20
+              },
+              {
+                "w": 270,
+                "h": 174,
+                "x": 662,
+                "y": 278,
+                "viewBox": "0 0 270 174",
+                "symbols": 0,
+                "uses": 0,
+                "texts": 2
+              },
+              {
+                "w": 270,
+                "h": 244,
+                "x": 976,
+                "y": 278,
+                "viewBox": "0 0 270 244",
+                "symbols": 0,
+                "uses": 0,
+                "texts": 12
+              }
+            ],
+            "date_inputs": [
+              "2026-10-01",
+              "2026-10-30"
+            ],
+            "ui_node_count": 20,
+            "chart_types_hint": 8,
+            "artifact_bytes": 30113,
+            "artifact_lines": 808,
+            "setdates_result": {
+              "ok": true,
+              "count": 2
+            },
+            "setdates_diff": {
+              "changed_pct": 2.926,
+              "bbox": [
+                35,
+                64,
+                1244,
+                546
+              ],
+              "mean_abs_diff": 2.337
+            },
+            "hover_tooltip_detected": true,
+            "hover_tooltip_text": "2026-10-05 周一天气阴参拜人数128 人祈愿合计90 件",
+            "hover_points": 54,
+            "hover_diff": {
+              "changed_pct": 1.581,
+              "bbox": [
+                713,
+                281,
+                984,
+                667
+              ],
+              "mean_abs_diff": 1.047
+            },
+            "frame_stats": {
+              "size": [
+                1280,
+                720
+              ],
+              "distinct_colors": 3341,
+              "stddev": [
+                43.77,
+                31.2,
+                29.54
+              ],
+              "mean": [
+                30.6,
+                30.2,
+                38.2
+              ]
+            },
+            "narrow_frame_stats": {
+              "size": [
+                640,
+                900
+              ],
+              "distinct_colors": 2619,
+              "stddev": [
+                48.87,
+                32.5,
+                31.85
+              ],
+              "mean": [
+                34.8,
+                32.7,
+                41.2
+              ]
+            },
+            "layout_main": {
+              "n_charts": 4,
+              "distinct_rows": 1,
+              "distinct_cols": 4
+            },
+            "layout_narrow": {
+              "n_charts": 4,
+              "distinct_rows": 2,
+              "distinct_cols": 2
+            }
+          },
+          "rubric_total": 24,
+          "rubric_max": 25,
+          "rubric_criteria": {
+            "信息层级与可读性（标题、图例、坐标轴、单位）": 5,
+            "图表正确性（4 类图表是否与数据一致）": 5,
+            "交互可用性（日期筛选联动、hover 提示）": 4,
+            "视觉统一与配色": 5,
+            "响应式表现": 5
+          },
+          "rubric_note": "折线按天气着色、散点标出相关系数 r=0.25；信息最丰富"
+        }
+      }
+    },
+    "tiers": {
+      "high": {
+        "n_designs": 4,
+        "artifacts_present": 4,
+        "total_out_tokens": 298440,
+        "mean_out_tokens": 74610,
+        "hard_passed": 72,
+        "hard_total": 72,
+        "hard_rate": 1.0,
+        "rubric_total": 85,
+        "rubric_max": 100
+      },
+      "xhigh": {
+        "n_designs": 4,
+        "artifacts_present": 4,
+        "total_out_tokens": 266694,
+        "mean_out_tokens": 66673.5,
+        "hard_passed": 72,
+        "hard_total": 72,
+        "hard_rate": 1.0,
+        "rubric_total": 87,
+        "rubric_max": 100
+      },
+      "max": {
+        "n_designs": 4,
+        "artifacts_present": 4,
+        "total_out_tokens": 463547,
+        "mean_out_tokens": 115886.8,
+        "hard_passed": 72,
+        "hard_total": 72,
+        "hard_rate": 1.0,
+        "rubric_total": 93,
+        "rubric_max": 100
+      }
+    },
+    "design_ids": [
+      "threejs_shrine",
+      "svg_icons",
+      "sql_schema",
+      "dashboard"
+    ]
+  },
+  "baseline": {
+    "bday": {
+      "high": {
+        "correct": true,
+        "out_tokens": 239,
+        "wall_s": 5.37
+      },
+      "xhigh": {
+        "correct": true,
+        "out_tokens": 380,
+        "wall_s": 6.47
+      },
+      "max": {
+        "correct": true,
+        "out_tokens": 335,
+        "wall_s": 4.5
+      }
+    }
+  },
+  "variance": {
+    "sumpow": {
+      "high": {
+        "pass_a_out": 7588,
+        "pass_b_out": 10150,
+        "pass_a_wall": 69.41,
+        "pass_b_wall": 91.26,
+        "pass_a_correct": true,
+        "pass_b_correct": true
+      },
+      "xhigh": {
+        "pass_a_out": 17299,
+        "pass_b_out": 8576,
+        "pass_a_wall": 149.22,
+        "pass_b_wall": 73.73,
+        "pass_a_correct": true,
+        "pass_b_correct": true
+      },
+      "max": {
+        "pass_a_out": 9036,
+        "pass_b_out": 11842,
+        "pass_a_wall": 85.94,
+        "pass_b_wall": 106.09,
+        "pass_a_correct": true,
+        "pass_b_correct": true
+      }
+    },
+    "factzeros": {
+      "xhigh": {
+        "pass_a_out": 910,
+        "pass_b_out": 722,
+        "pass_a_wall": 11.17,
+        "pass_b_wall": 11.19,
+        "pass_a_correct": true,
+        "pass_b_correct": true
+      },
+      "max": {
+        "pass_a_out": 577,
+        "pass_b_out": 1018,
+        "pass_a_wall": 8.98,
+        "pass_b_wall": 10.87,
+        "pass_a_correct": true,
+        "pass_b_correct": true
+      },
+      "high": {
+        "pass_a_out": 749,
+        "pass_b_out": 1050,
+        "pass_a_wall": 9.55,
+        "pass_b_wall": 11.02,
+        "pass_a_correct": true,
+        "pass_b_correct": true
+      }
+    }
+  },
+  "repeat_pass": "h2",
+  "caveats": [
+    "每道硬题每档只跑一次，样本量小，正确率只能说明“这套题上的表现”。",
+    "设计题三档并行生成，耗时受并发影响，不可跨档比较；成本请看输出 token。",
+    "设计题的 rubric 分数是制作者在匿名化产物上的自评，不是独立评审。",
+    "硬题在隔离的 CLI 环境中运行，工具调用被禁止；设计题允许写文件与执行命令。"
+  ]
+}

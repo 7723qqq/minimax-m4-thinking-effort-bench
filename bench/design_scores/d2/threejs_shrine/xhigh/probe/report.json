@@ -1,0 +1,114 @@
+{
+  "startedAt": "2026-12-07T17:31:50.805Z",
+  "root": "G:\\shiping\\.bench_tmp\\design_d2\\threejs_shrine\\xhigh",
+  "page": "index.html",
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  },
+  "chrome": "C:/Program Files/Google/Chrome/Application/chrome.exe",
+  "consoleErrors": [],
+  "consoleWarnings": [],
+  "exceptions": [],
+  "requests": [
+    "http://127.0.0.1:64138/index.html",
+    "http://127.0.0.1:64138/vendor/three.module.js",
+    "http://127.0.0.1:64138/vendor/addons/controls/OrbitControls.js"
+  ],
+  "externalRequests": [],
+  "shots": [
+    {
+      "t": 2000,
+      "file": "shot_02000ms.png"
+    },
+    {
+      "t": 6000,
+      "file": "shot_06000ms.png"
+    },
+    {
+      "t": 12000,
+      "file": "shot_12000ms.png"
+    },
+    {
+      "t": 20000,
+      "file": "shot_20000ms.png"
+    },
+    {
+      "t": 30000,
+      "file": "shot_30000ms.png"
+    }
+  ],
+  "interactions": {
+    "drag": {
+      "before": "drag_before.png",
+      "after": "drag_after.png"
+    },
+    "wheel": {
+      "before": "wheel_before.png",
+      "after": "wheel_after.png"
+    }
+  },
+  "probes": {
+    "title": "博丽神社 · 微缩景观",
+    "readyState": "complete",
+    "canvasCount": 1,
+    "canvases": [
+      {
+        "w": 1280,
+        "h": 720,
+        "cssW": 1280,
+        "cssH": 720
+      }
+    ],
+    "webgl": true,
+    "uiNodeCount": 0,
+    "uiNodes": [],
+    "bodyChildren": [
+      "script",
+      "canvas"
+    ],
+    "dateInputs": [],
+    "svgs": [],
+    "rafCount": 467,
+    "pageErrors": [],
+    "scriptTags": 2,
+    "externalScripts": []
+  },
+  "finished": true,
+  "error": null,
+  "pageUrl": "http://127.0.0.1:64138/index.html",
+  "probesAfter": {
+    "title": "博丽神社 · 微缩景观",
+    "readyState": "complete",
+    "canvasCount": 1,
+    "canvases": [
+      {
+        "w": 1280,
+        "h": 720,
+        "cssW": 1280,
+        "cssH": 720
+      }
+    ],
+    "webgl": true,
+    "uiNodeCount": 0,
+    "uiNodes": [],
+    "bodyChildren": [
+      "script",
+      "canvas"
+    ],
+    "dateInputs": [],
+    "svgs": [],
+    "rafCount": 536,
+    "pageErrors": [],
+    "scriptTags": 2,
+    "externalScripts": []
+  },
+  "rafTimes": [
+    35911.79999998212,
+    35981.40000000596,
+    36052.90000000596,
+    36125,
+    36193
+  ],
+  "finishedAt": "2026-12-07T17:32:27.343Z"
+}

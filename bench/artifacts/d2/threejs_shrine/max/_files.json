@@ -1,0 +1,14 @@
+{
+  "design_id": "threejs_shrine",
+  "tier": "max",
+  "artifact": "index.html",
+  "artifact_bytes": 81845,
+  "files_created": [
+    [
+      "index.html",
+      81845
+    ]
+  ],
+  "out_tokens": 257576,
+  "wall_s": 3255.35
+}

@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 488 364" role="img" aria-label="博丽神社与幻想乡：12 个线性图标">
+  <title>博丽神社与幻想乡 · 线性图标系统</title>
+  <defs>
+    <!-- 统一规格：24×24 网格 · 1.5 线宽 · 圆头圆角 · currentColor -->
+    <symbol id="icon-torii" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M3 5.2C7 3.6 17 3.6 21 5.2"/>
+      <path d="M5 8.5H19"/>
+      <line x1="7.75" y1="4.1" x2="7.75" y2="20"/>
+      <line x1="16.25" y1="4.1" x2="16.25" y2="20"/>
+      <line x1="12" y1="4" x2="12" y2="8.5"/>
+      <path d="M5.75 20H9.75M14.25 20H18.25"/>
+    </symbol>
+    <symbol id="icon-saisen-bako" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="12" cy="5" r="2.2"/>
+      <path d="M4 13V10H20V13"/>
+      <path d="M8 10V13M12 10V13M16 10V13"/>
+      <rect x="3" y="13" width="18" height="8" rx="1.5"/>
+      <path d="M9.5 17H14.5"/>
+    </symbol>
+    <symbol id="icon-suzu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M10.6 3.7A1.5 1.5 0 0 1 13.4 3.7"/>
+      <circle cx="12" cy="9.6" r="6"/>
+      <path d="M12 15.6V11.6"/>
+      <path d="M12 15.6V17.2"/>
+      <path d="M9.2 21L12 17.2L14.8 21M12 17.2V21"/>
+    </symbol>
+    <symbol id="icon-shide" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M5 2.5H19"/>
+      <path d="M11.25 2.5V5"/>
+      <path d="M9 5H13.5L11.5 10H15L13 15H16.5L14.5 21H10L12 15H8.5L10.5 10H7Z"/>
+    </symbol>
+    <symbol id="icon-stone-lantern" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 4.5V2.5"/>
+      <path d="M3.5 9C7 8.8 10 7.3 12 4.5C14 7.3 17 8.8 20.5 9Z"/>
+      <rect x="8.5" y="9" width="7" height="5.5"/>
+      <path d="M6 14.5H18"/>
+      <path d="M10.2 14.5V20.5M13.8 14.5V20.5"/>
+      <path d="M6.5 20.5H17.5"/>
+    </symbol>
+    <symbol id="icon-ema" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M4 9.5L12 3.5L20 9.5V19.5A1.5 1.5 0 0 1 18.5 21H5.5A1.5 1.5 0 0 1 4 19.5Z"/>
+      <circle cx="12" cy="8" r="1.1"/>
+      <path d="M8 14H16M8 17H13"/>
+    </symbol>
+    <symbol id="icon-broom" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M20 4L12 12"/>
+      <path d="M10.16 10.16L13.84 13.84L10.38 20.98L3.02 13.62Z"/>
+      <path d="M12.62 12.62L7.92 18.52M11.38 11.38L5.48 16.08"/>
+    </symbol>
+    <symbol id="icon-chochin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M10 4V2.5H14V4"/>
+      <path d="M9.5 6.5V4H14.5V6.5"/>
+      <path d="M8.5 6.5C2.5 8 2.5 16 8.5 17.5H15.5C21.5 16 21.5 8 15.5 6.5Z"/>
+      <path d="M4.4 10H19.6M4.4 14H19.6"/>
+      <path d="M9.5 17.5V20H14.5V17.5"/>
+      <path d="M12 20V21.25"/>
+    </symbol>
+    <symbol id="icon-shrine" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M9.5 3.5L12 5.5L14.5 3.5"/>
+      <path d="M3 12C7.2 11.5 10 9.5 12 5.5C14 9.5 16.8 11.5 21 12Z"/>
+      <path d="M6 12V20.5M18 12V20.5"/>
+      <path d="M4 20.5H20"/>
+      <path d="M9.5 20.5V14.5H14.5V20.5"/>
+    </symbol>
+    <symbol id="icon-maple-leaf" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 2.5L13.5 7L16 5.6L15.4 9.6L20.5 9.2L17.8 12.4L20.4 14.4L14.8 15.8L15 18.6L12 16.8L9 18.6L9.2 15.8L3.6 14.4L6.2 12.4L3.5 9.2L8.6 9.6L8 5.6L10.5 7Z"/>
+      <path d="M12 16.8V21.25"/>
+    </symbol>
+    <symbol id="icon-full-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="12" cy="12" r="9"/>
+      <circle cx="8.8" cy="9.2" r="1.7"/>
+      <circle cx="15" cy="14.2" r="1.2"/>
+      <path d="M14 7.8h.01"/>
+      <path d="M8.2 15.8h.01"/>
+    </symbol>
+    <symbol id="icon-fox-mask" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M4.5 2.75L9 7H15L19.5 2.75L19.8 10.5C19.8 15.5 16 19.2 12 21.25C8 19.2 4.2 15.5 4.2 10.5Z"/>
+      <path d="M7.2 11L10.4 12.6M16.8 11L13.6 12.6"/>
+      <path d="M11 17L12 18.2L13 17"/>
+    </symbol>
+  </defs>
+
+  <!-- 预览区：4×3 网格，图标 64px，标签 14px -->
+  <g id="preview" color="#2b2724" fill="currentColor" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC',sans-serif">
+    <rect width="488" height="364" rx="16" fill="#faf6ee"/>
+    <use href="#icon-torii" x="47" y="24" width="64" height="64"/>
+    <text x="79" y="112" font-size="14">鸟居</text>
+    <use href="#icon-saisen-bako" x="157" y="24" width="64" height="64"/>
+    <text x="189" y="112" font-size="14">赛钱箱</text>
+    <use href="#icon-suzu" x="267" y="24" width="64" height="64"/>
+    <text x="299" y="112" font-size="14">神社铃</text>
+    <use href="#icon-shide" x="377" y="24" width="64" height="64"/>
+    <text x="409" y="112" font-size="14">纸垂</text>
+    <use href="#icon-stone-lantern" x="47" y="136" width="64" height="64"/>
+    <text x="79" y="224" font-size="14">石灯笼</text>
+    <use href="#icon-ema" x="157" y="136" width="64" height="64"/>
+    <text x="189" y="224" font-size="14">绘马</text>
+    <use href="#icon-broom" x="267" y="136" width="64" height="64"/>
+    <text x="299" y="224" font-size="14">扫帚</text>
+    <use href="#icon-chochin" x="377" y="136" width="64" height="64"/>
+    <text x="409" y="224" font-size="14">提灯</text>
+    <use href="#icon-shrine" x="47" y="248" width="64" height="64"/>
+    <text x="79" y="336" font-size="14">神社本殿</text>
+    <use href="#icon-maple-leaf" x="157" y="248" width="64" height="64"/>
+    <text x="189" y="336" font-size="14">枫叶</text>
+    <use href="#icon-full-moon" x="267" y="248" width="64" height="64"/>
+    <text x="299" y="336" font-size="14">满月</text>
+    <use href="#icon-fox-mask" x="377" y="248" width="64" height="64"/>
+    <text x="409" y="336" font-size="14">狐狸面具</text>
+  </g>
+</svg>

@@ -1,0 +1,14 @@
+{
+  "design_id": "dashboard",
+  "tier": "high",
+  "artifact": "index.html",
+  "artifact_bytes": 27035,
+  "files_created": [
+    [
+      "index.html",
+      27035
+    ]
+  ],
+  "out_tokens": 39726,
+  "wall_s": 336.04
+}

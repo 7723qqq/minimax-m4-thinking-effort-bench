@@ -1,0 +1,40 @@
+{
+  "startedAt": "2026-12-07T17:50:33.265Z",
+  "root": "G:\\shiping\\.bench_tmp\\design_d2\\svg_icons\\high",
+  "page": "icons.svg",
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  },
+  "chrome": "C:/Program Files/Google/Chrome/Application/chrome.exe",
+  "consoleErrors": [],
+  "consoleWarnings": [],
+  "exceptions": [],
+  "requests": [
+    "http://127.0.0.1:65239/icons.svg",
+    "http://127.0.0.1:65239/favicon.ico"
+  ],
+  "externalRequests": [],
+  "shots": [
+    {
+      "t": 1200,
+      "file": "shot_01200ms.png"
+    },
+    {
+      "t": 3000,
+      "file": "shot_03000ms.png"
+    }
+  ],
+  "interactions": {},
+  "probes": {
+    "__error": "Uncaught"
+  },
+  "finished": true,
+  "error": null,
+  "pageUrl": "http://127.0.0.1:65239/icons.svg",
+  "probesAfter": {
+    "__error": "Uncaught"
+  },
+  "rafTimes": [],
+  "finishedAt": "2026-12-07T17:50:36.642Z"
+}

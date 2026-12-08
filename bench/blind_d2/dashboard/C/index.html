@@ -1,0 +1,807 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>博丽神社 · 2026 年 10 月参拜与祈愿统计</title>
+<style>
+:root{
+  color-scheme:dark;
+  --bg:#0d0f15;--panel:#161a24;--panel-2:#1c2130;--border:#272d3d;
+  --text:#e9ecf3;--muted:#9aa3b8;--dim:#6c7589;
+  --c1:#e8574c;--c2:#f0b54a;--c3:#3fb8a5;--c4:#7f8cf5;
+  --sun:#f0b54a;--cloud:#a3adbf;--rain:#4f9df0;
+  --radius:14px;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{
+  background:radial-gradient(1200px 480px at 50% -220px,#1c2235 0%,transparent 70%),var(--bg);
+  color:var(--text);
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC","Source Han Sans SC",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  font-size:14px;line-height:1.5;-webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:1720px;margin:0 auto;padding:20px 20px 28px}
+.top{display:flex;flex-wrap:wrap;gap:14px 20px;align-items:flex-end;justify-content:space-between;margin-bottom:14px}
+.brand{display:flex;align-items:center;gap:12px;min-width:0}
+.torii{width:46px;height:46px;flex:none;padding:6px;background:var(--panel);border:1px solid var(--border);border-radius:12px}
+h1{margin:0;font-size:22px;line-height:1.3;font-weight:700}
+h1 small{display:block;font-size:13px;font-weight:500;color:var(--muted);margin-top:2px}
+.sub{margin:2px 0 0;font-size:12.5px;color:var(--muted)}
+.controls{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.field{display:flex;flex-direction:column;gap:4px;font-size:12px;color:var(--muted)}
+input[type=date]{background:var(--panel);color:var(--text);border:1px solid var(--border);border-radius:10px;padding:8px 10px;font:inherit;font-size:13px;min-width:148px}
+button{background:var(--panel-2);color:var(--text);border:1px solid var(--border);border-radius:10px;padding:9px 14px;font:inherit;font-size:13px;cursor:pointer}
+button:hover{border-color:var(--c1)}
+input[type=date]:focus-visible,button:focus-visible{outline:2px solid var(--c2);outline-offset:2px}
+.grid{display:grid;gap:14px;grid-template-columns:minmax(0,1fr)}
+.card{background:var(--panel);border:1px solid var(--border);border-radius:var(--radius);padding:14px;min-width:0;display:flex;flex-direction:column}
+.card h2{margin:0;font-size:15px;font-weight:600}
+.hint{margin:2px 0 8px;font-size:12px;color:var(--muted)}
+.chart{position:relative;width:100%}
+.chart svg{display:block;width:100%;height:auto;overflow:visible}
+.tick{fill:var(--dim);font-size:10.5px;font-variant-numeric:tabular-nums}
+.ax{stroke:var(--border);stroke-width:1}
+.grid-line{stroke:var(--border);stroke-dasharray:3 4;opacity:.55}
+.line{fill:none;stroke:var(--c1);stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round}
+.pt{stroke:var(--panel);stroke-width:1.2}
+.slice{stroke:var(--panel);stroke-width:2}
+.f-c1{fill:var(--c1)}.f-c2{fill:var(--c2)}.f-c3{fill:var(--c3)}.f-c4{fill:var(--c4)}
+.f-sun{fill:var(--sun)}.f-cloud{fill:var(--cloud)}.f-rain{fill:var(--rain)}
+.tip{position:fixed;z-index:50;left:0;top:0;pointer-events:none;min-width:150px;max-width:260px;padding:8px 10px;border:1px solid #3a4257;border-radius:10px;background:rgba(13,15,21,.96);box-shadow:0 10px 28px rgba(0,0,0,.45);font-size:12.5px;line-height:1.55;font-variant-numeric:tabular-nums;opacity:0;transition:opacity .12s}
+.tip.on{opacity:1}
+@media (min-width:640px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:1200px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.tip b{display:block;font-size:13px;margin-bottom:2px}
+.tip .row{display:flex;justify-content:space-between;gap:16px}
+.tip .row span:first-child{color:var(--muted)}
+.tip .row span:last-child{font-weight:600}
+.pt{transition:stroke-width .12s}
+.pt.is-active{stroke:#fff;stroke-width:2.6}
+.hit{fill:transparent}
+.guide{stroke:var(--muted);stroke-width:1;stroke-dasharray:2 3;opacity:0}
+.guide.is-active{opacity:.9}
+.area{fill:url(#lineGrad)}
+.bar{transition:filter .15s}
+.bar.is-active{filter:brightness(1.3)}
+.val{fill:var(--text);font-size:9.5px;font-variant-numeric:tabular-nums}
+.slice{transition:filter .15s,opacity .15s,transform .15s;transform-box:fill-box;transform-origin:center}
+.slice.is-active{filter:brightness(1.15);transform:scale(1.04)}
+.slice.is-dim{opacity:.4}
+.trend{stroke:var(--c3);stroke-width:1.6;stroke-dasharray:5 4;opacity:.9}
+.axis-title{fill:var(--muted);font-size:10.5px}
+.donut-total{fill:var(--text);font-size:22px;font-weight:700;font-variant-numeric:tabular-nums}
+.donut-label{fill:var(--muted);font-size:10.5px}
+.legend{display:flex;flex-wrap:wrap;gap:4px 12px;margin-top:8px;min-height:20px;font-size:12px;line-height:20px;color:var(--muted)}
+.legend .it{display:inline-flex;align-items:center;gap:6px}
+.legend .sw{width:10px;height:10px;border-radius:50%;flex:none}
+.legend .sq{border-radius:3px}
+.legend .sw.f-c1{background:var(--c1)}.legend .sw.f-c2{background:var(--c2)}
+.legend .sw.f-c3{background:var(--c3)}.legend .sw.f-c4{background:var(--c4)}
+.legend .sw.f-sun{background:var(--sun)}.legend .sw.f-cloud{background:var(--cloud)}.legend .sw.f-rain{background:var(--rain)}
+.legend .ln{width:16px;height:0;border-top:2px dashed var(--c3);flex:none}
+.legend.wish{display:grid;grid-template-columns:minmax(0,1fr);gap:4px}
+.legend.wish .it{display:grid;grid-template-columns:10px 1fr auto auto;gap:10px}
+.legend.wish .nm{color:var(--text)}
+.legend.wish .num{text-align:right;color:var(--text);font-variant-numeric:tabular-nums}
+.legend.wish .pct{min-width:46px;text-align:right;font-variant-numeric:tabular-nums}
+.kpis{display:grid;gap:14px;grid-template-columns:minmax(0,1fr);margin-bottom:14px}
+.kpi{background:linear-gradient(180deg,var(--panel-2),var(--panel));border:1px solid var(--border);border-radius:var(--radius);padding:12px 14px}
+.kpi .k{font-size:12px;color:var(--muted)}
+.kpi .v{font-size:24px;line-height:1.25;font-weight:700;font-variant-numeric:tabular-nums;margin-top:2px}
+.kpi .v small{font-size:12px;font-weight:500;color:var(--muted);margin-left:5px}
+.kpi .d{font-size:12px;color:var(--dim);margin-top:2px}
+.empty{margin:0;padding:60px 0;text-align:center;color:var(--muted);font-size:13px}
+.foot{margin-top:16px;font-size:12px;color:var(--dim)}
+@media (min-width:640px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:1200px){.kpis{grid-template-columns:repeat(4,minmax(0,1fr))}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="brand">
+      <svg class="torii" viewBox="0 0 48 48" aria-hidden="true">
+        <path d="M3 9c14 5 28 5 42 0l1 6c-15 5-29 5-44 0z" fill="#e8574c"/>
+        <rect x="8" y="19" width="32" height="4" rx="1" fill="#e8574c"/>
+        <rect x="12" y="23" width="5" height="20" rx="1" fill="#e8574c"/>
+        <rect x="31" y="23" width="5" height="20" rx="1" fill="#e8574c"/>
+      </svg>
+      <div>
+        <h1>博丽神社<small>2026 年 10 月参拜与祈愿统计</small></h1>
+        <p class="sub" id="rangeText"></p>
+      </div>
+    </div>
+    <div class="controls">
+      <label class="field">起始日期<input type="date" id="startDate" min="2026-10-01" max="2026-10-30" value="2026-10-01"></label>
+      <label class="field">结束日期<input type="date" id="endDate" min="2026-10-01" max="2026-10-30" value="2026-10-30"></label>
+      <button type="button" id="resetBtn">重置</button>
+    </div>
+  </header>
+  <section class="kpis" id="kpis" aria-label="关键指标"></section>
+  <main class="grid">
+    <section class="card">
+      <h2>每日参拜人数</h2>
+      <p class="hint">折线图 · 单位：人</p>
+      <div class="chart" id="lineChart"></div>
+      <div class="legend" id="lineLegend"></div>
+    </section>
+    <section class="card">
+      <h2>星期平均参拜人数</h2>
+      <p class="hint">柱状图 · 周一至周日日均</p>
+      <div class="chart" id="weekdayChart"></div>
+      <div class="legend" id="weekdayLegend"></div>
+    </section>
+    <section class="card">
+      <h2>祈愿类型占比</h2>
+      <p class="hint">环形图 · 单位：件</p>
+      <div class="chart" id="wishChart"></div>
+      <div class="legend wish" id="wishLegend"></div>
+    </section>
+    <section class="card">
+      <h2>气温与参拜人数</h2>
+      <p class="hint">散点图 · 横轴气温，纵轴人数</p>
+      <div class="chart" id="scatterChart"></div>
+      <div class="legend" id="scatterLegend"></div>
+    </section>
+  </main>
+  <footer class="foot">数据为 2026 年 10 月共 30 日的参拜与祈愿记录，全部内嵌于本页面；四个图表随上方日期区间联动更新。</footer>
+</div>
+<div class="tip" id="tooltip" aria-hidden="true"></div>
+<script>
+const DATA = [
+ {
+  "date": "2026-10-01",
+  "visitors": 173,
+  "weather": "晴",
+  "temp": 24.5,
+  "wishes": {
+   "绘马": 18,
+   "御神签": 30,
+   "祈愿铃": 34,
+   "其他": 17
+  }
+ },
+ {
+  "date": "2026-10-02",
+  "visitors": 153,
+  "weather": "晴",
+  "temp": 12.7,
+  "wishes": {
+   "绘马": 13,
+   "御神签": 30,
+   "祈愿铃": 11,
+   "其他": 15
+  }
+ },
+ {
+  "date": "2026-10-03",
+  "visitors": 271,
+  "weather": "晴",
+  "temp": 19.8,
+  "wishes": {
+   "绘马": 51,
+   "御神签": 14,
+   "祈愿铃": 15,
+   "其他": 31
+  }
+ },
+ {
+  "date": "2026-10-04",
+  "visitors": 243,
+  "weather": "阴",
+  "temp": 19.3,
+  "wishes": {
+   "绘马": 42,
+   "御神签": 23,
+   "祈愿铃": 45,
+   "其他": 15
+  }
+ },
+ {
+  "date": "2026-10-05",
+  "visitors": 128,
+  "weather": "阴",
+  "temp": 19.4,
+  "wishes": {
+   "绘马": 23,
+   "御神签": 26,
+   "祈愿铃": 21,
+   "其他": 20
+  }
+ },
+ {
+  "date": "2026-10-06",
+  "visitors": 66,
+  "weather": "雨",
+  "temp": 19.3,
+  "wishes": {
+   "绘马": 12,
+   "御神签": 13,
+   "祈愿铃": 10,
+   "其他": 9
+  }
+ },
+ {
+  "date": "2026-10-07",
+  "visitors": 127,
+  "weather": "阴",
+  "temp": 18.2,
+  "wishes": {
+   "绘马": 21,
+   "御神签": 7,
+   "祈愿铃": 14,
+   "其他": 11
+  }
+ },
+ {
+  "date": "2026-10-08",
+  "visitors": 212,
+  "weather": "晴",
+  "temp": 18.8,
+  "wishes": {
+   "绘马": 19,
+   "御神签": 39,
+   "祈愿铃": 18,
+   "其他": 40
+  }
+ },
+ {
+  "date": "2026-10-09",
+  "visitors": 80,
+  "weather": "雨",
+  "temp": 14.0,
+  "wishes": {
+   "绘马": 14,
+   "御神签": 9,
+   "祈愿铃": 8,
+   "其他": 9
+  }
+ },
+ {
+  "date": "2026-10-10",
+  "visitors": 192,
+  "weather": "阴",
+  "temp": 25.3,
+  "wishes": {
+   "绘马": 37,
+   "御神签": 26,
+   "祈愿铃": 41,
+   "其他": 15
+  }
+ },
+ {
+  "date": "2026-10-11",
+  "visitors": 316,
+  "weather": "晴",
+  "temp": 17.0,
+  "wishes": {
+   "绘马": 54,
+   "御神签": 32,
+   "祈愿铃": 28,
+   "其他": 38
+  }
+ },
+ {
+  "date": "2026-10-12",
+  "visitors": 110,
+  "weather": "阴",
+  "temp": 22.8,
+  "wishes": {
+   "绘马": 18,
+   "御神签": 14,
+   "祈愿铃": 16,
+   "其他": 23
+  }
+ },
+ {
+  "date": "2026-10-13",
+  "visitors": 175,
+  "weather": "晴",
+  "temp": 20.7,
+  "wishes": {
+   "绘马": 28,
+   "御神签": 31,
+   "祈愿铃": 18,
+   "其他": 19
+  }
+ },
+ {
+  "date": "2026-10-14",
+  "visitors": 146,
+  "weather": "阴",
+  "temp": 25.2,
+  "wishes": {
+   "绘马": 28,
+   "御神签": 8,
+   "祈愿铃": 14,
+   "其他": 23
+  }
+ },
+ {
+  "date": "2026-10-15",
+  "visitors": 159,
+  "weather": "晴",
+  "temp": 23.4,
+  "wishes": {
+   "绘马": 12,
+   "御神签": 25,
+   "祈愿铃": 17,
+   "其他": 13
+  }
+ },
+ {
+  "date": "2026-10-16",
+  "visitors": 111,
+  "weather": "阴",
+  "temp": 13.3,
+  "wishes": {
+   "绘马": 6,
+   "御神签": 17,
+   "祈愿铃": 5,
+   "其他": 10
+  }
+ },
+ {
+  "date": "2026-10-17",
+  "visitors": 270,
+  "weather": "晴",
+  "temp": 17.5,
+  "wishes": {
+   "绘马": 54,
+   "御神签": 56,
+   "祈愿铃": 31,
+   "其他": 37
+  }
+ },
+ {
+  "date": "2026-10-18",
+  "visitors": 186,
+  "weather": "阴",
+  "temp": 18.5,
+  "wishes": {
+   "绘马": 10,
+   "御神签": 23,
+   "祈愿铃": 17,
+   "其他": 13
+  }
+ },
+ {
+  "date": "2026-10-19",
+  "visitors": 123,
+  "weather": "阴",
+  "temp": 17.3,
+  "wishes": {
+   "绘马": 8,
+   "御神签": 22,
+   "祈愿铃": 8,
+   "其他": 18
+  }
+ },
+ {
+  "date": "2026-10-20",
+  "visitors": 172,
+  "weather": "晴",
+  "temp": 12.9,
+  "wishes": {
+   "绘马": 36,
+   "御神签": 36,
+   "祈愿铃": 26,
+   "其他": 24
+  }
+ },
+ {
+  "date": "2026-10-21",
+  "visitors": 145,
+  "weather": "阴",
+  "temp": 12.3,
+  "wishes": {
+   "绘马": 24,
+   "御神签": 17,
+   "祈愿铃": 14,
+   "其他": 15
+  }
+ },
+ {
+  "date": "2026-10-22",
+  "visitors": 155,
+  "weather": "阴",
+  "temp": 18.6,
+  "wishes": {
+   "绘马": 27,
+   "御神签": 30,
+   "祈愿铃": 21,
+   "其他": 21
+  }
+ },
+ {
+  "date": "2026-10-23",
+  "visitors": 155,
+  "weather": "晴",
+  "temp": 14.3,
+  "wishes": {
+   "绘马": 28,
+   "御神签": 33,
+   "祈愿铃": 29,
+   "其他": 8
+  }
+ },
+ {
+  "date": "2026-10-24",
+  "visitors": 95,
+  "weather": "雨",
+  "temp": 9.5,
+  "wishes": {
+   "绘马": 7,
+   "御神签": 7,
+   "祈愿铃": 4,
+   "其他": 20
+  }
+ },
+ {
+  "date": "2026-10-25",
+  "visitors": 247,
+  "weather": "晴",
+  "temp": 16.6,
+  "wishes": {
+   "绘马": 45,
+   "御神签": 53,
+   "祈愿铃": 17,
+   "其他": 36
+  }
+ },
+ {
+  "date": "2026-10-26",
+  "visitors": 145,
+  "weather": "阴",
+  "temp": 23.4,
+  "wishes": {
+   "绘马": 21,
+   "御神签": 7,
+   "祈愿铃": 8,
+   "其他": 19
+  }
+ },
+ {
+  "date": "2026-10-27",
+  "visitors": 156,
+  "weather": "晴",
+  "temp": 18.9,
+  "wishes": {
+   "绘马": 31,
+   "御神签": 32,
+   "祈愿铃": 31,
+   "其他": 27
+  }
+ },
+ {
+  "date": "2026-10-28",
+  "visitors": 69,
+  "weather": "雨",
+  "temp": 8.4,
+  "wishes": {
+   "绘马": 4,
+   "御神签": 14,
+   "祈愿铃": 12,
+   "其他": 12
+  }
+ },
+ {
+  "date": "2026-10-29",
+  "visitors": 153,
+  "weather": "晴",
+  "temp": 15.5,
+  "wishes": {
+   "绘马": 20,
+   "御神签": 23,
+   "祈愿铃": 23,
+   "其他": 13
+  }
+ },
+ {
+  "date": "2026-10-30",
+  "visitors": 161,
+  "weather": "晴",
+  "temp": 18.7,
+  "wishes": {
+   "绘马": 9,
+   "御神签": 22,
+   "祈愿铃": 8,
+   "其他": 33
+  }
+ }
+];
+
+const WISH_TYPES = ['绘马', '御神签', '祈愿铃', '其他'];
+const WISH_CLASS = {'绘马': 'f-c1', '御神签': 'f-c2', '祈愿铃': 'f-c3', '其他': 'f-c4'};
+const WCLASS = {'晴': 'f-sun', '阴': 'f-cloud', '雨': 'f-rain'};
+const WEEKDAYS = ['周一', '周二', '周三', '周四', '周五', '周六', '周日'];
+const DATA_MIN = '2026-10-01', DATA_MAX = '2026-10-30';
+const NS = 'http://www.w3.org/2000/svg';
+
+const fmtInt = n => Math.round(n).toLocaleString('zh-CN');
+const fmt1 = n => n.toLocaleString('zh-CN', {minimumFractionDigits: 1, maximumFractionDigits: 1});
+const fmtPct = n => fmt1(n) + '%';
+const r1 = v => Math.round(v * 10) / 10;
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
+const sumWishes = d => WISH_TYPES.reduce((s, t) => s + d.wishes[t], 0);
+const weekdayIndex = s => { const p = s.split('-').map(Number); return (new Date(p[0], p[1] - 1, p[2]).getDay() + 6) % 7; };
+
+function svgEl(name, attrs, parent, text) {
+  const n = document.createElementNS(NS, name);
+  for (const k in attrs) n.setAttribute(k, attrs[k]);
+  if (text !== undefined) n.textContent = text;
+  if (parent) parent.appendChild(n);
+  return n;
+}
+function niceScale(max, n) {
+  if (!(max > 0)) return {max: 1, step: 1, ticks: [0, 1]};
+  const raw = max / n, mag = Math.pow(10, Math.floor(Math.log10(raw))), norm = raw / mag;
+  const step = (norm <= 1 ? 1 : norm <= 1.5 ? 1.5 : norm <= 2 ? 2 : norm <= 2.5 ? 2.5 : norm <= 3 ? 3 : norm <= 4 ? 4 : norm <= 5 ? 5 : norm <= 6 ? 6 : norm <= 8 ? 8 : 10) * mag;
+  const top = Math.ceil(max / step - 1e-9) * step, ticks = [];
+  for (let v = 0; v <= top + step * 1e-9; v += step) ticks.push(+v.toFixed(6));
+  return {max: top, step, ticks};
+}
+function niceRange(min, max, n) {
+  if (min === max) { min -= 1; max += 1; }
+  const raw = (max - min) / n, mag = Math.pow(10, Math.floor(Math.log10(raw))), norm = raw / mag;
+  const step = (norm <= 1 ? 1 : norm <= 2 ? 2 : norm <= 2.5 ? 2.5 : norm <= 5 ? 5 : 10) * mag;
+  const lo = Math.floor(min / step + 1e-9) * step, hi = Math.ceil(max / step - 1e-9) * step, ticks = [];
+  for (let v = lo; v <= hi + step * 1e-9; v += step) ticks.push(+v.toFixed(6));
+  return {min: lo, max: hi, step, ticks};
+}
+function ringPath(cx, cy, R, r, a0, a1) {
+  const P = (rad, a) => r1(cx + rad * Math.cos(a)) + ',' + r1(cy + rad * Math.sin(a));
+  if (a1 - a0 >= Math.PI * 2 - 1e-9) {
+    return 'M' + P(R, a0) + 'A' + R + ',' + R + ' 0 1 1 ' + P(R, a0 + Math.PI) + 'A' + R + ',' + R + ' 0 1 1 ' + P(R, a0) + 'Z' +
+           'M' + P(r, a0) + 'A' + r + ',' + r + ' 0 1 0 ' + P(r, a0 + Math.PI) + 'A' + r + ',' + r + ' 0 1 0 ' + P(r, a0) + 'Z';
+  }
+  const big = a1 - a0 > Math.PI ? 1 : 0;
+  return 'M' + P(R, a0) + 'A' + R + ',' + R + ' 0 ' + big + ' 1 ' + P(R, a1) +
+         'L' + P(r, a1) + 'A' + r + ',' + r + ' 0 ' + big + ' 0 ' + P(r, a0) + 'Z';
+}
+function chartSize(box, legendPx) {
+  const w = Math.max(220, Math.round(box.clientWidth || 300));
+  return {w, h: Math.round(Math.max(240, Math.min(320, w))) - (legendPx || 0)};
+}
+function makeSvg(box, w, h, label) {
+  box.replaceChildren();
+  return svgEl('svg', {viewBox: '0 0 ' + w + ' ' + h, width: w, height: h, role: 'img', 'aria-label': label}, box);
+}
+function drawYAxis(svg, sc, y, m, w) {
+  const f = sc.step < 1 ? fmt1 : fmtInt;
+  sc.ticks.forEach(v => {
+    const yy = Math.round(y(v)) + 0.5;
+    svgEl('line', {class: v === 0 ? 'ax' : 'grid-line', x1: m.l, x2: w - m.r, y1: yy, y2: yy}, svg);
+    svgEl('text', {class: 'tick', x: m.l - 6, y: yy + 3.5, 'text-anchor': 'end'}, svg, f(v));
+  });
+}
+
+const state = {start: DATA_MIN, end: DATA_MAX};
+const filtered = () => DATA.filter(d => d.date >= state.start && d.date <= state.end);
+
+function renderLine(rows) {
+  const box = document.getElementById('lineChart');
+  const {w, h} = chartSize(box, 26);
+  const m = {t: 14, r: 12, b: 28, l: 38}, pw = w - m.l - m.r, ph = h - m.t - m.b;
+  fillLegend(document.getElementById('lineLegend'), WEATHER_LEGEND.concat(['点色＝天气']));
+  if (!rows.length) { showEmpty(box); return; }
+  const svg = makeSvg(box, w, h, '每日参拜人数折线图');
+  const sc = niceScale(Math.max(...rows.map(d => d.visitors)), 5);
+  const n = rows.length, band = pw / n;
+  const x = i => m.l + band * (i + 0.5), y = v => m.t + ph - v / sc.max * ph;
+  const grad = svgEl('linearGradient', {id: 'lineGrad', x1: 0, y1: 0, x2: 0, y2: 1}, svgEl('defs', {}, svg));
+  svgEl('stop', {offset: '0%', style: 'stop-color:var(--c1);stop-opacity:.42'}, grad);
+  svgEl('stop', {offset: '100%', style: 'stop-color:var(--c1);stop-opacity:0'}, grad);
+  drawYAxis(svg, sc, y, m, w);
+  const pts = rows.map((d, i) => [r1(x(i)), r1(y(d.visitors))]);
+  if (n > 1) {
+    const d = 'M' + pts.map(p => p.join(',')).join('L');
+    svgEl('path', {class: 'area', d: d + 'L' + pts[n - 1][0] + ',' + (m.t + ph) + 'L' + pts[0][0] + ',' + (m.t + ph) + 'Z'}, svg);
+    svgEl('path', {class: 'line', d}, svg);
+  }
+  const stride = Math.max(1, Math.ceil(38 / band)), lastTick = Math.floor((n - 1) / stride) * stride;
+  rows.forEach((d, i) => {
+    if (i % stride === 0 || (i === n - 1 && (i - lastTick) * band >= 38))
+      svgEl('text', {class: 'tick', x: pts[i][0], y: h - 10, 'text-anchor': 'middle'}, svg, d.date.slice(5));
+  });
+  rows.forEach((d, i) => {
+    const k = 'l' + i;
+    const tip = tipRows(d.date + ' ' + WEEKDAYS[weekdayIndex(d.date)], [['天气', d.weather], ['参拜人数', fmtInt(d.visitors) + ' 人'], ['祈愿合计', fmtInt(sumWishes(d)) + ' 件']]);
+    svgEl('line', {class: 'guide', x1: pts[i][0], x2: pts[i][0], y1: m.t, y2: m.t + ph, 'data-k': k}, svg);
+    svgEl('circle', {class: 'pt ' + WCLASS[d.weather], cx: pts[i][0], cy: pts[i][1], r: n > 20 ? 3 : 4, 'data-k': k}, svg);
+    svgEl('rect', {class: 'hit', x: r1(m.l + band * i), y: m.t, width: r1(band), height: ph, 'data-tip': tip, 'data-hl': k}, svg);
+  });
+}
+function barPath(x, y, w, h, r) {
+  r = Math.max(0, Math.min(r, w / 2, h));
+  return 'M' + x + ',' + (y + h) + 'V' + (y + r) + 'Q' + x + ',' + y + ' ' + (x + r) + ',' + y +
+         'H' + (x + w - r) + 'Q' + (x + w) + ',' + y + ' ' + (x + w) + ',' + (y + r) + 'V' + (y + h) + 'Z';
+}
+function renderWeekday(rows) {
+  const box = document.getElementById('weekdayChart');
+  const {w, h} = chartSize(box, 26);
+  const m = {t: 18, r: 8, b: 28, l: 34}, pw = w - m.l - m.r, ph = h - m.t - m.b;
+  fillLegend(document.getElementById('weekdayLegend'), [['sw sq f-c1', '平均参拜人数'], ['sw sq f-c2', '最高均值']]);
+  if (!rows.length) { showEmpty(box); return; }
+  const agg = WEEKDAYS.map((name, i) => {
+    const ds = rows.filter(d => weekdayIndex(d.date) === i);
+    const sum = ds.reduce((s, d) => s + d.visitors, 0);
+    return {name, days: ds.length, sum, avg: ds.length ? sum / ds.length : 0};
+  });
+  const best = agg.reduce((a, b) => b.avg > a.avg ? b : a);
+  const sc = niceScale(best.avg, 5);
+  const svg = makeSvg(box, w, h, '按星期平均参拜人数柱状图');
+  drawYAxis(svg, sc, v => m.t + ph - v / sc.max * ph, m, w);
+  const band = pw / 7, bw = Math.min(36, band * 0.64), base = m.t + ph;
+  agg.forEach((a, i) => {
+    const cx = m.l + band * (i + 0.5), bh = a.avg / sc.max * ph;
+    if (a.days) {
+      const tip = tipRows(a.name, [['平均参拜', fmt1(a.avg) + ' 人'], ['统计天数', fmtInt(a.days) + ' 天'], ['合计参拜', fmtInt(a.sum) + ' 人']]);
+      svgEl('path', {class: 'bar ' + (a === best ? 'f-c2' : 'f-c1'), d: barPath(r1(cx - bw / 2), r1(base - bh), r1(bw), r1(bh), 5), 'data-tip': tip, 'data-hl': 'w' + i, 'data-k': 'w' + i}, svg);
+      if (band >= 27) svgEl('text', {class: 'val', x: r1(cx), y: r1(base - bh - 5), 'text-anchor': 'middle'}, svg, fmt1(a.avg));
+    }
+    svgEl('text', {class: 'tick', x: r1(cx), y: h - 10, 'text-anchor': 'middle'}, svg, a.name);
+  });
+}
+function renderDonut(rows) {
+  const box = document.getElementById('wishChart'), legend = document.getElementById('wishLegend');
+  const {w, h} = chartSize(box, 96);
+  legend.replaceChildren();
+  const totals = WISH_TYPES.map(t => rows.reduce((s, d) => s + d.wishes[t], 0));
+  const total = totals.reduce((a, b) => a + b, 0);
+  if (!total) { showEmpty(box); return; }
+  const svg = makeSvg(box, w, h, '祈愿类型占比环形图');
+  const cx = w / 2, cy = h / 2, R = Math.min(w, h) / 2 - 6, r = R * 0.64;
+  let a0 = -Math.PI / 2;
+  WISH_TYPES.forEach((t, i) => {
+    const v = totals[i];
+    if (!v) return;
+    const a1 = a0 + v / total * Math.PI * 2;
+    const tip = tipRows(t, [['数量', fmtInt(v) + ' 件'], ['占比', fmtPct(v / total * 100)]]);
+    svgEl('path', {class: 'slice ' + WISH_CLASS[t], d: ringPath(cx, cy, R, r, a0, a1), 'data-tip': tip, 'data-hl': 'd' + i, 'data-k': 'd' + i}, svg);
+    const it = document.createElement('div');
+    it.className = 'it';
+    it.setAttribute('data-tip', tip);
+    it.setAttribute('data-hl', 'd' + i);
+    it.innerHTML = '<span class="sw sq ' + WISH_CLASS[t] + '"></span><span class="nm">' + esc(t) + '</span>' +
+                   '<span class="num">' + fmtInt(v) + ' 件</span><span class="pct">' + fmtPct(v / total * 100) + '</span>';
+    legend.appendChild(it);
+    a0 = a1;
+  });
+  svgEl('text', {class: 'donut-total', x: r1(cx), y: r1(cy + 1), 'text-anchor': 'middle'}, svg, fmtInt(total));
+  svgEl('text', {class: 'donut-label', x: r1(cx), y: r1(cy + 19), 'text-anchor': 'middle'}, svg, '祈愿总数（件）');
+}
+function renderScatter(rows) {
+  const box = document.getElementById('scatterChart');
+  const {w, h} = chartSize(box, 26);
+  const m = {t: 14, r: 12, b: 34, l: 38}, pw = w - m.l - m.r, ph = h - m.t - m.b;
+  const legend = WEATHER_LEGEND.slice();
+  if (!rows.length) { showEmpty(box); fillLegend(document.getElementById('scatterLegend'), legend); return; }
+  const svg = makeSvg(box, w, h, '气温与参拜人数散点图');
+  const temps = rows.map(d => d.temp), n = rows.length;
+  const xr = niceRange(Math.min(...temps), Math.max(...temps), 5);
+  const ysc = niceScale(Math.max(...rows.map(d => d.visitors)), 5);
+  const x = v => m.l + (v - xr.min) / (xr.max - xr.min) * pw, y = v => m.t + ph - v / ysc.max * ph;
+  drawYAxis(svg, ysc, y, m, w);
+  xr.ticks.forEach(v => {
+    const xx = Math.round(x(v)) + 0.5;
+    svgEl('line', {class: 'grid-line', x1: xx, x2: xx, y1: m.t, y2: m.t + ph}, svg);
+    svgEl('text', {class: 'tick', x: xx, y: h - 17, 'text-anchor': 'middle'}, svg, fmt1(v));
+  });
+  svgEl('text', {class: 'axis-title', x: m.l + pw, y: h - 3, 'text-anchor': 'end'}, svg, '气温（℃）');
+  const mx = temps.reduce((a, b) => a + b, 0) / n, my = rows.reduce((s, d) => s + d.visitors, 0) / n;
+  let sxy = 0, sxx = 0, syy = 0;
+  rows.forEach(d => { const dx = d.temp - mx, dy = d.visitors - my; sxy += dx * dy; sxx += dx * dx; syy += dy * dy; });
+  if (n > 1 && sxx > 0 && syy > 0) {
+    const slope = sxy / sxx, icpt = my - slope * mx;
+    const clip = svgEl('clipPath', {id: 'plotClip'}, svgEl('defs', {}, svg));
+    svgEl('rect', {x: m.l, y: m.t, width: pw, height: ph}, clip);
+    svgEl('line', {class: 'trend', x1: r1(x(xr.min)), y1: r1(y(icpt + slope * xr.min)), x2: r1(x(xr.max)), y2: r1(y(icpt + slope * xr.max)), 'clip-path': 'url(#plotClip)'}, svg);
+    legend.push(['ln', '趋势 r=' + (sxy / Math.sqrt(sxx * syy)).toFixed(2)]);
+  }
+  fillLegend(document.getElementById('scatterLegend'), legend);
+  rows.forEach((d, i) => {
+    const tip = tipRows(d.date + ' ' + WEEKDAYS[weekdayIndex(d.date)], [['天气', d.weather], ['气温', fmt1(d.temp) + ' ℃'], ['参拜人数', fmtInt(d.visitors) + ' 人']]);
+    svgEl('circle', {class: 'pt ' + WCLASS[d.weather], cx: r1(x(d.temp)), cy: r1(y(d.visitors)), r: 4.5, 'data-tip': tip, 'data-hl': 's' + i}, svg);
+  });
+}
+
+function renderKpis(rows) {
+  const days = rows.length, temps = rows.map(d => d.temp);
+  const totalV = rows.reduce((s, d) => s + d.visitors, 0);
+  const totalW = rows.reduce((s, d) => s + sumWishes(d), 0);
+  const peak = days ? rows.reduce((a, d) => d.visitors > a.visitors ? d : a) : null;
+  const cards = [
+    ['参拜总人数', days ? fmtInt(totalV) : '—', '人', days ? '共 ' + fmtInt(days) + ' 天' : '—'],
+    ['日均参拜', days ? fmt1(totalV / days) : '—', '人', peak ? '单日最高 ' + fmtInt(peak.visitors) + ' 人（' + peak.date.slice(5) + '）' : '—'],
+    ['祈愿总数', days ? fmtInt(totalW) : '—', '件', days ? '日均 ' + fmt1(totalW / days) + ' 件' : '—'],
+    ['平均气温', days ? fmt1(temps.reduce((a, b) => a + b, 0) / days) : '—', '℃', days ? '最低 ' + fmt1(Math.min(...temps)) + ' ℃ / 最高 ' + fmt1(Math.max(...temps)) + ' ℃' : '—'],
+  ];
+  document.getElementById('kpis').innerHTML = cards.map(c =>
+    '<div class="kpi"><div class="k">' + c[0] + '</div><div class="v">' + c[1] + '<small>' + c[2] + '</small></div><div class="d">' + c[3] + '</div></div>').join('');
+}
+function renderAll() {
+  const rows = filtered();
+  document.getElementById('rangeText').textContent = '数据区间：' + state.start + ' 至 ' + state.end + ' · 共 ' + fmtInt(rows.length) + ' 天';
+  renderKpis(rows);
+  renderLine(rows);
+  renderWeekday(rows);
+  renderDonut(rows);
+  renderScatter(rows);
+  hideTip();
+}
+let resizeTimer = 0;
+addEventListener('resize', () => { clearTimeout(resizeTimer); resizeTimer = setTimeout(renderAll, 120); });
+
+const startEl = document.getElementById('startDate'), endEl = document.getElementById('endDate');
+const clampDate = (v, fb) => !v ? fb : v < DATA_MIN ? DATA_MIN : v > DATA_MAX ? DATA_MAX : v;
+function syncInputs() { startEl.value = state.start; endEl.value = state.end; }
+startEl.addEventListener('change', () => {
+  state.start = clampDate(startEl.value, DATA_MIN);
+  if (state.start > state.end) state.end = state.start;
+  syncInputs(); renderAll();
+});
+endEl.addEventListener('change', () => {
+  state.end = clampDate(endEl.value, DATA_MAX);
+  if (state.end < state.start) state.start = state.end;
+  syncInputs(); renderAll();
+});
+document.getElementById('resetBtn').addEventListener('click', () => {
+  state.start = DATA_MIN; state.end = DATA_MAX;
+  syncInputs(); renderAll();
+});
+
+/* ---- 提示框、图例与空状态 ---- */
+const tipEl = document.getElementById('tooltip');
+const WEATHER_LEGEND = [['sw f-sun', '晴'], ['sw f-cloud', '阴'], ['sw f-rain', '雨']];
+
+function tipRows(title, rows) {
+  return '<b>' + esc(title) + '</b>' + rows.map(r => '<div class="row"><span>' + esc(r[0]) + '</span><span>' + esc(r[1]) + '</span></div>').join('');
+}
+function showTip(e, html) {
+  tipEl.innerHTML = html;
+  tipEl.classList.add('on');
+  const r = tipEl.getBoundingClientRect(), pad = 14;
+  let x = e.clientX + pad, y = e.clientY + pad;
+  if (x + r.width > innerWidth - 8) x = e.clientX - r.width - pad;
+  if (y + r.height > innerHeight - 8) y = e.clientY - r.height - pad;
+  tipEl.style.left = Math.max(8, x) + 'px';
+  tipEl.style.top = Math.max(8, y) + 'px';
+}
+function hideTip() { tipEl.classList.remove('on'); }
+function bindTip(card) {
+  let cur = null;
+  const setActive = key => {
+    if (key === cur) return;
+    cur = key;
+    card.querySelectorAll('.is-active').forEach(n => n.classList.remove('is-active'));
+    if (key) card.querySelectorAll('[data-k="' + key + '"]').forEach(n => n.classList.add('is-active'));
+    card.querySelectorAll('.slice').forEach(n => n.classList.toggle('is-dim', !!key && n.getAttribute('data-k') !== key));
+  };
+  card.addEventListener('pointermove', e => {
+    const t = e.target.closest('[data-tip]');
+    if (!t) { setActive(null); hideTip(); return; }
+    setActive(t.getAttribute('data-hl'));
+    showTip(e, t.getAttribute('data-tip'));
+  });
+  card.addEventListener('pointerleave', () => { setActive(null); hideTip(); });
+}
+document.querySelectorAll('.card').forEach(bindTip);
+
+function fillLegend(el, items) {
+  el.innerHTML = items.map(i => typeof i === 'string'
+    ? '<span class="it">' + esc(i) + '</span>'
+    : '<span class="it"><span class="' + i[0] + '"></span>' + esc(i[1]) + '</span>').join('');
+}
+function showEmpty(box) {
+  const p = document.createElement('p');
+  p.className = 'empty';
+  p.textContent = '所选区间内没有数据';
+  box.replaceChildren(p);
+}
+syncInputs();
+renderAll();
+</script>
+</body>
+</html>
